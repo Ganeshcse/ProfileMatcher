@@ -1,0 +1,11 @@
+<Window x:Class="ProfileMatcher.App.ImageViewerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:ProfileMatcher.App"
+        Title="Image" Width="1000" Height="800" MinWidth="400" MinHeight="300"
+        WindowStartupLocation="CenterOwner" FontFamily="Segoe UI" FontSize="13"
+        PreviewKeyDown="Window_PreviewKeyDown">
+    <Grid Margin="8">
+        <local:ImageViewerControl x:Name="Viewer" ShowPopupButton="False" />
+    </Grid>
+</Window>

@@ -1,0 +1,23 @@
+2026-12-24 13:27:53.101 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-24 13:27:53.658 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-24 13:27:53.658 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-24 13:27:53.658 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-24 13:27:53.658 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-24 13:27:53.658 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-24 13:27:53.658 [INF] Setup check OK: Duplicate profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\DuplicateProfiles
+2026-12-24 13:27:53.658 [INF] Setup check OK: Incompatible profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Incompatible
+2026-12-24 13:27:53.658 [INF] Setup check OK: Needs Review folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview
+2026-12-24 13:27:53.658 [INF] Setup check OK: Photos folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos
+2026-12-24 13:27:53.659 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-24 13:27:53.659 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-24 13:27:53.659 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-24 13:27:53.659 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-24 13:27:53.659 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-24 13:27:53.659 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-24 13:27:53.680 [INF] Loaded bride details from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json
+2026-12-24 13:28:11.683 [INF] Moved profile NA from Incompatible to Matching
+2026-12-24 13:28:14.685 [INF] Moved profile NA from Matching to Incompatible
+2026-12-24 13:28:21.535 [INF] Moved profile NA from Incompatible to Matching
+2026-12-24 13:28:27.316 [INF] Moved profile NA from Matching to Incompatible
+2026-12-24 13:30:13.973 [INF] Moved profile NA from Incompatible to Matching
+2026-12-24 13:30:19.228 [INF] Moved profile NA from Matching to Incompatible

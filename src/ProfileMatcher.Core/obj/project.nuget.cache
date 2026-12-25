@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "qnXB7U9qBK8=",
+  "success": true,
+  "projectFilePath": "D:\\GitHubRepos\\ProfileMatcher\\src\\ProfileMatcher.Core\\ProfileMatcher.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\320101543\\.nuget\\packages\\bblanchon.pdfium.linux\\160.0.8193\\bblanchon.pdfium.linux.160.0.8193.nupkg.sha512",
+    "C:\\Users\\320101543\\.nuget\\packages\\bblanchon.pdfium.macos\\160.0.8193\\bblanchon.pdfium.macos.160.0.8193.nupkg.sha512",
+    "C:\\Users\\320101543\\.nuget\\packages\\bblanchon.pdfium.win32\\160.0.8193\\bblanchon.pdfium.win32.160.0.8193.nupkg.sha512",
+    "C:\\Users\\320101543\\.nuget\\packages\\documentformat.openxml\\3.5.1\\documentformat.openxml.3.5.1.nupkg.sha512",
+    "C:\\Users\\320101543\\.nuget\\packages\\documentformat.openxml.framework\\3.5.1\\documentformat.openxml.framework.3.5.1.nupkg.sha512",
+    "C:\\Users\\320101543\\.nuget\\packages\\microsoft.bcl.memory\\11.0.1\\microsoft.bcl.memory.11.0.1.nupkg.sha512",
+    "C:\\Users\\320101543\\.nuget\\packages\\pdfpig\\0.1.16\\pdfpig.0.1.16.nupkg.sha512",
+    "C:\\Users\\320101543\\.nuget\\packages\\pdftoimage\\6.1.0\\pdftoimage.6.1.0.nupkg.sha512",
+    "C:\\Users\\320101543\\.nuget\\packages\\serilog\\4.4.2\\serilog.4.4.2.nupkg.sha512",
+    "C:\\Users\\320101543\\.nuget\\packages\\skiasharp\\4.159.0\\skiasharp.4.159.0.nupkg.sha512",
+    "C:\\Users\\320101543\\.nuget\\packages\\skiasharp.nativeassets.linux.nodependencies\\4.159.0\\skiasharp.nativeassets.linux.nodependencies.4.159.0.nupkg.sha512",
+    "C:\\Users\\320101543\\.nuget\\packages\\skiasharp.nativeassets.macos\\4.159.0\\skiasharp.nativeassets.macos.4.159.0.nupkg.sha512",
+    "C:\\Users\\320101543\\.nuget\\packages\\skiasharp.nativeassets.win32\\4.159.0\\skiasharp.nativeassets.win32.4.159.0.nupkg.sha512",
+    "C:\\Users\\320101543\\.nuget\\packages\\system.io.packaging\\10.0.2\\system.io.packaging.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

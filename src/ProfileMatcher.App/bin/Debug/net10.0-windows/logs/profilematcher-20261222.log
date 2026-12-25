@@ -1,0 +1,336 @@
+2026-12-22 00:10:51.271 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-22 00:10:51.717 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-22 00:10:51.717 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-22 00:10:51.717 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-22 00:10:51.717 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-22 00:10:51.717 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-22 00:10:51.717 [INF] Setup check OK: Duplicate profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\DuplicateProfiles
+2026-12-22 00:10:51.717 [INF] Setup check OK: Incompatible profiles folder - Created: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Incompatible
+2026-12-22 00:10:51.718 [INF] Setup check OK: Needs Review folder - Created: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview
+2026-12-22 00:10:51.718 [INF] Setup check OK: Photos folder - Created: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos
+2026-12-22 00:10:51.718 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-22 00:10:51.718 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-22 00:10:51.718 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-22 00:10:51.718 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-22 00:10:51.718 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-22 00:10:51.718 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-22 00:10:51.742 [INF] Loaded bride details from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json
+2026-12-22 00:11:32.554 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-22 00:11:32.931 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-22 00:11:32.931 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-22 00:11:32.931 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-22 00:11:32.931 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-22 00:11:32.931 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-22 00:11:32.931 [INF] Setup check OK: Duplicate profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\DuplicateProfiles
+2026-12-22 00:11:32.931 [INF] Setup check OK: Incompatible profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Incompatible
+2026-12-22 00:11:32.931 [INF] Setup check OK: Needs Review folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview
+2026-12-22 00:11:32.931 [INF] Setup check OK: Photos folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos
+2026-12-22 00:11:32.931 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-22 00:11:32.931 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-22 00:11:32.931 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-22 00:11:32.931 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-22 00:11:32.931 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-22 00:11:32.931 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-22 00:11:32.952 [INF] Loaded bride details from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json
+2026-12-22 00:12:13.132 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-22 00:12:13.515 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-22 00:12:13.515 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-22 00:12:13.515 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-22 00:12:13.515 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-22 00:12:13.515 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-22 00:12:13.515 [INF] Setup check OK: Duplicate profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\DuplicateProfiles
+2026-12-22 00:12:13.515 [INF] Setup check OK: Incompatible profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Incompatible
+2026-12-22 00:12:13.515 [INF] Setup check OK: Needs Review folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview
+2026-12-22 00:12:13.515 [INF] Setup check OK: Photos folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos
+2026-12-22 00:12:13.515 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-22 00:12:13.515 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-22 00:12:13.515 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-22 00:12:13.515 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-22 00:12:13.515 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-22 00:12:13.515 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-22 00:12:13.536 [INF] Loaded bride details from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json
+2026-12-22 00:12:53.980 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-22 00:12:54.353 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-22 00:12:54.354 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-22 00:12:54.354 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-22 00:12:54.354 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-22 00:12:54.354 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-22 00:12:54.354 [INF] Setup check OK: Duplicate profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\DuplicateProfiles
+2026-12-22 00:12:54.354 [INF] Setup check OK: Incompatible profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Incompatible
+2026-12-22 00:12:54.354 [INF] Setup check OK: Needs Review folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview
+2026-12-22 00:12:54.354 [INF] Setup check OK: Photos folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos
+2026-12-22 00:12:54.354 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-22 00:12:54.354 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-22 00:12:54.354 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-22 00:12:54.354 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-22 00:12:54.354 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-22 00:12:54.354 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-22 00:12:54.378 [INF] Loaded bride details from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json
+2026-12-22 00:13:29.140 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-22 00:13:29.516 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-22 00:13:29.516 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-22 00:13:29.516 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-22 00:13:29.516 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-22 00:13:29.516 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-22 00:13:29.516 [INF] Setup check OK: Duplicate profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\DuplicateProfiles
+2026-12-22 00:13:29.516 [INF] Setup check OK: Incompatible profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Incompatible
+2026-12-22 00:13:29.516 [INF] Setup check OK: Needs Review folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview
+2026-12-22 00:13:29.516 [INF] Setup check OK: Photos folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos
+2026-12-22 00:13:29.516 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-22 00:13:29.516 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-22 00:13:29.516 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-22 00:13:29.516 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-22 00:13:29.516 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-22 00:13:29.516 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-22 00:13:29.538 [INF] Loaded bride details from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json
+2026-12-22 00:13:57.663 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-22 00:13:58.031 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-22 00:13:58.031 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-22 00:13:58.031 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-22 00:13:58.031 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-22 00:13:58.031 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-22 00:13:58.031 [INF] Setup check OK: Duplicate profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\DuplicateProfiles
+2026-12-22 00:13:58.031 [INF] Setup check OK: Incompatible profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Incompatible
+2026-12-22 00:13:58.031 [INF] Setup check OK: Needs Review folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview
+2026-12-22 00:13:58.031 [INF] Setup check OK: Photos folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos
+2026-12-22 00:13:58.031 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-22 00:13:58.031 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-22 00:13:58.031 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-22 00:13:58.031 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-22 00:13:58.031 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-22 00:13:58.031 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-22 00:13:58.050 [INF] Loaded bride details from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json
+2026-12-22 00:14:19.023 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-22 00:14:19.411 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-22 00:14:19.411 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-22 00:14:19.411 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-22 00:14:19.411 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-22 00:14:19.411 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-22 00:14:19.411 [INF] Setup check OK: Duplicate profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\DuplicateProfiles
+2026-12-22 00:14:19.411 [INF] Setup check OK: Incompatible profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Incompatible
+2026-12-22 00:14:19.411 [INF] Setup check OK: Needs Review folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview
+2026-12-22 00:14:19.411 [INF] Setup check OK: Photos folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos
+2026-12-22 00:14:19.411 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-22 00:14:19.411 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-22 00:14:19.411 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-22 00:14:19.411 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-22 00:14:19.411 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-22 00:14:19.411 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-22 00:14:19.434 [INF] Loaded bride details from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json
+2026-12-22 00:14:41.292 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-22 00:14:41.648 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-22 00:14:41.648 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-22 00:14:41.648 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-22 00:14:41.648 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-22 00:14:41.648 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-22 00:14:41.648 [INF] Setup check OK: Duplicate profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\DuplicateProfiles
+2026-12-22 00:14:41.648 [INF] Setup check OK: Incompatible profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Incompatible
+2026-12-22 00:14:41.648 [INF] Setup check OK: Needs Review folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview
+2026-12-22 00:14:41.648 [INF] Setup check OK: Photos folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos
+2026-12-22 00:14:41.648 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-22 00:14:41.648 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-22 00:14:41.648 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-22 00:14:41.648 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-22 00:14:41.648 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-22 00:14:41.648 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-22 00:14:41.668 [INF] Loaded bride details from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json
+2026-12-22 00:18:34.740 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-22 00:18:35.119 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-22 00:18:35.120 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-22 00:18:35.120 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-22 00:18:35.120 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-22 00:18:35.120 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-22 00:18:35.120 [INF] Setup check OK: Duplicate profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\DuplicateProfiles
+2026-12-22 00:18:35.120 [INF] Setup check OK: Incompatible profiles folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Incompatible
+2026-12-22 00:18:35.120 [INF] Setup check OK: Needs Review folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview
+2026-12-22 00:18:35.120 [INF] Setup check OK: Photos folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos
+2026-12-22 00:18:35.120 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-22 00:18:35.120 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-22 00:18:35.120 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-22 00:18:35.120 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-22 00:18:35.120 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-22 00:18:35.120 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-22 00:18:35.140 [INF] Loaded bride details from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json
+2026-12-22 00:21:25.110 [INF] Processing 62 file(s) from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-22 00:21:26.474 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:21:27.887 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-22 00:21:28.784 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-22 00:21:28.837 [WRN] File: WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg | Groom: NA | Stage: Parse details | Result: Needs Review (No details found) | Reason: No profile details could be recognised in the file (no field labels found). | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview\22.12.2026\WhatsApp Image 2026-12-13 at 8.07.59 AM.json
+2026-12-22 00:21:30.390 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:21:32.069 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-22 00:21:33.574 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-22 00:21:33.588 [WRN] File: WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg | Groom: NA | Stage: Parse details | Result: Needs Review (No details found) | Reason: No profile details could be recognised in the file (no field labels found). | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview\22.12.2026\WhatsApp Image 2026-12-13 at 8.08.01 AM.json
+2026-12-22 00:21:34.698 [DBG] OCR of IMG-20240619-WA0255.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:21:37.503 [DBG] IMG-20240619-WA0255.jpg: 41 readable word(s); text area 880x713 read again.
+2026-12-22 00:21:38.637 [DBG] OCR of IMG-20240619-WA0255.jpg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-22 00:21:39.347 [DBG] OCR of IMG-20240619-WA0255.jpg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-22 00:21:39.352 [WRN] File: IMG-20240619-WA0255.jpg | Groom: NA | Stage: Parse details | Result: Needs Review (No details found) | Reason: Field labels were found, but no name, date of birth, star, gothram or salary could be read. | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview\22.12.2026\IMG-20240619-WA0255.json
+2026-12-22 00:21:40.952 [DBG] OCR of IMG-20240624-WA0008.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:21:42.746 [DBG] OCR of IMG-20240624-WA0008.jpg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-22 00:21:43.945 [DBG] OCR of IMG-20240624-WA0008.jpg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-22 00:21:43.951 [WRN] File: IMG-20240624-WA0008.jpg | Groom: NA | Stage: Parse details | Result: Needs Review (No details found) | Reason: No profile details could be recognised in the file (no field labels found). | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview\22.12.2026\IMG-20240624-WA0008.json
+2026-12-22 00:21:45.298 [DBG] OCR of IMG-20240701-WA0257.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:21:46.792 [DBG] OCR of IMG-20240701-WA0257.jpg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-22 00:21:47.520 [DBG] OCR of IMG-20240701-WA0257.jpg with OCR psm=4 found only 1 labels; trying another setting.
+2026-12-22 00:21:51.562 [DBG] IMG-20240701-WA0257.jpg: 33 readable word(s); text area 619x956 read again.
+2026-12-22 00:21:51.569 [WRN] File: IMG-20240701-WA0257.jpg | Groom: NA | Stage: Parse details | Result: Needs Review (No details found) | Reason: Field labels were found, but no name, date of birth, star, gothram or salary could be read. | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview\22.12.2026\IMG-20240701-WA0257.json
+2026-12-22 00:21:52.521 [DBG] OCR of IMG-20240729-WA0466.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:21:53.867 [DBG] IMG-20240729-WA0466.jpg: only 1 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:21:53.874 [INF] File: IMG-20240729-WA0466.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20240729-WA0466.json
+2026-12-22 00:21:54.983 [DBG] OCR of IMG-20240801-WA0820.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:21:56.376 [DBG] IMG-20240801-WA0820.jpg: only 2 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:21:56.380 [INF] File: IMG-20240801-WA0820.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20240801-WA0820.json
+2026-12-22 00:21:57.310 [DBG] OCR of IMG-20240811-WA0743.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:21:58.920 [DBG] IMG-20240811-WA0743.jpg: only 0 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:21:58.925 [INF] File: IMG-20240811-WA0743.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20240811-WA0743.json
+2026-12-22 00:21:59.897 [DBG] OCR of IMG-20240814-WA0633.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:01.340 [DBG] IMG-20240814-WA0633.jpg: only 0 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:22:01.344 [INF] File: IMG-20240814-WA0633.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20240814-WA0633.json
+2026-12-22 00:22:01.775 [DBG] OCR of IMG-20240830-WA0859.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:02.871 [DBG] IMG-20240830-WA0859.jpg: only 0 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:22:02.875 [INF] File: IMG-20240830-WA0859.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20240830-WA0859.json
+2026-12-22 00:22:04.314 [DBG] OCR of IMG-20240701-WA0281.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:07.106 [DBG] IMG-20240701-WA0281.jpg: 20 readable word(s); text area 771x779 read again.
+2026-12-22 00:22:07.111 [WRN] File: IMG-20240701-WA0281.jpg | Groom: Sainath Chidura | Stage: Parse details | Not found in the profile (saved as NA): Father's name, Contact number, Address, Star, Salary
+2026-12-22 00:22:07.121 [INF] File: IMG-20240701-WA0281.jpg | Groom: Sainath Chidura | Result: Partial-Matching (needs review) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\22.12.2026\Sainath Chidura.json
+2026-12-22 00:22:09.177 [DBG] OCR of IMG-20240704-WA0158.jpg with OCR psm=6 found only 1 labels; trying another setting.
+2026-12-22 00:22:11.206 [DBG] OCR of IMG-20240704-WA0158.jpg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-22 00:22:12.635 [DBG] OCR of IMG-20240704-WA0158.jpg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-22 00:22:12.642 [WRN] File: IMG-20240704-WA0158.jpg | Groom: NA | Stage: Parse details | Result: Needs Review (No details found) | Reason: Field labels were found, but no name, date of birth, star, gothram or salary could be read. | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview\22.12.2026\IMG-20240704-WA0158.json
+2026-12-22 00:22:14.897 [DBG] OCR of IMG-20240718-WA0275.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:17.232 [DBG] OCR of IMG-20240718-WA0275.jpg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-22 00:22:18.583 [DBG] OCR of IMG-20240718-WA0275.jpg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-22 00:22:18.590 [WRN] File: IMG-20240718-WA0275.jpg | Groom: NA | Stage: Parse details | Result: Needs Review (No details found) | Reason: No profile details could be recognised in the file (no field labels found). | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview\22.12.2026\IMG-20240718-WA0275.json
+2026-12-22 00:22:20.328 [DBG] OCR of IMG-20240806-WA0256.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:21.846 [DBG] IMG-20240806-WA0256.jpg: only 0 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:22:21.850 [INF] File: IMG-20240806-WA0256.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20240806-WA0256.json
+2026-12-22 00:22:22.785 [DBG] OCR of IMG-20240807-WA0237.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:23.770 [DBG] IMG-20240807-WA0237.jpg: only 5 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:22:23.774 [INF] File: IMG-20240807-WA0237.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20240807-WA0237.json
+2026-12-22 00:22:24.744 [DBG] OCR of IMG-20240810-WA0387.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:26.268 [DBG] IMG-20240810-WA0387.jpg: only 1 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:22:26.274 [INF] File: IMG-20240810-WA0387.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20240810-WA0387.json
+2026-12-22 00:22:28.741 [DBG] OCR of IMG-20240817-WA0623.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:30.672 [DBG] IMG-20240817-WA0623.jpg: only 2 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:22:30.679 [INF] File: IMG-20240817-WA0623.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20240817-WA0623.json
+2026-12-22 00:22:34.092 [DBG] OCR of IMG-20240831-WA0617.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:38.048 [DBG] OCR of IMG-20240831-WA0617.jpg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-22 00:22:41.006 [DBG] OCR of IMG-20240831-WA0617.jpg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-22 00:22:41.014 [WRN] File: IMG-20240831-WA0617.jpg | Groom: NA | Stage: Parse details | Result: Needs Review (No details found) | Reason: No profile details could be recognised in the file (no field labels found). | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview\22.12.2026\IMG-20240831-WA0617.json
+2026-12-22 00:22:41.804 [DBG] OCR of IMG-20240905-WA0628.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:42.990 [DBG] IMG-20240905-WA0628.jpg: only 1 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:22:42.995 [INF] File: IMG-20240905-WA0628.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20240905-WA0628.json
+2026-12-22 00:22:44.239 [DBG] OCR of IMG-20240919-WA0047.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:45.282 [DBG] OCR of IMG-20240919-WA0047.jpg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-22 00:22:46.078 [DBG] OCR of IMG-20240919-WA0047.jpg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-22 00:22:46.082 [WRN] File: IMG-20240919-WA0047.jpg | Groom: NA | Stage: Parse details | Result: Needs Review (No details found) | Reason: No profile details could be recognised in the file (no field labels found). | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview\22.12.2026\IMG-20240919-WA0047.json
+2026-12-22 00:22:46.657 [DBG] OCR of IMG-20241001-WA0159.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:47.987 [DBG] IMG-20241001-WA0159.jpg: only 0 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:22:47.990 [INF] File: IMG-20241001-WA0159.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241001-WA0159.json
+2026-12-22 00:22:48.474 [DBG] OCR of IMG-20241009-WA0771.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:49.976 [DBG] IMG-20241009-WA0771.jpg: only 5 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:22:49.980 [INF] File: IMG-20241009-WA0771.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241009-WA0771.json
+2026-12-22 00:22:50.948 [DBG] OCR of IMG-20241016-WA0234.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:51.897 [DBG] OCR of IMG-20241016-WA0234.jpg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-22 00:22:52.804 [DBG] OCR of IMG-20241016-WA0234.jpg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-22 00:22:52.808 [WRN] File: IMG-20241016-WA0234.jpg | Groom: NA | Stage: Parse details | Result: Needs Review (No details found) | Reason: No profile details could be recognised in the file (no field labels found). | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview\22.12.2026\IMG-20241016-WA0234.json
+2026-12-22 00:22:53.673 [DBG] OCR of IMG-20241020-WA0153.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:55.649 [DBG] IMG-20241020-WA0153.jpg: only 1 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:22:55.653 [INF] File: IMG-20241020-WA0153.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241020-WA0153.json
+2026-12-22 00:22:56.224 [DBG] OCR of IMG-20241024-WA0411.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:22:57.535 [DBG] IMG-20241024-WA0411.jpg: only 0 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:22:57.539 [INF] File: IMG-20241024-WA0411.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241024-WA0411.json
+2026-12-22 00:22:58.412 [DBG] OCR of IMG-20240903-WA0056.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:00.920 [DBG] IMG-20240903-WA0056.jpg: 21 readable word(s); text area 776x768 read again.
+2026-12-22 00:23:01.769 [DBG] OCR of IMG-20240903-WA0056.jpg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-22 00:23:02.617 [DBG] OCR of IMG-20240903-WA0056.jpg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-22 00:23:02.621 [WRN] File: IMG-20240903-WA0056.jpg | Groom: NA | Stage: Parse details | Result: Needs Review (No details found) | Reason: No profile details could be recognised in the file (no field labels found). | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview\22.12.2026\IMG-20240903-WA0056.json
+2026-12-22 00:23:08.593 [DBG] OCR of IMG-20240917-WA0237.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:14.517 [DBG] OCR of IMG-20240917-WA0237.jpg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-22 00:23:17.019 [DBG] OCR of IMG-20240917-WA0237.jpg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-22 00:23:17.037 [WRN] File: IMG-20240917-WA0237.jpg | Groom: NA | Stage: Parse details | Result: Needs Review (No details found) | Reason: No profile details could be recognised in the file (no field labels found). | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\NeedsReview\22.12.2026\IMG-20240917-WA0237.json
+2026-12-22 00:23:17.751 [DBG] OCR of IMG-20241012-WA0215.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:18.933 [DBG] IMG-20241012-WA0215.jpg: only 1 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:18.937 [INF] File: IMG-20241012-WA0215.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241012-WA0215.json
+2026-12-22 00:23:19.565 [DBG] OCR of IMG-20241017-WA0286.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:20.910 [DBG] IMG-20241017-WA0286.jpg: only 3 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:20.914 [INF] File: IMG-20241017-WA0286.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241017-WA0286.json
+2026-12-22 00:23:22.809 [DBG] OCR of IMG-20241022-WA0302.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:24.253 [DBG] IMG-20241022-WA0302.jpg: only 4 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:24.256 [INF] File: IMG-20241022-WA0302.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241022-WA0302.json
+2026-12-22 00:23:25.095 [DBG] OCR of IMG-20241023-WA0506.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:26.364 [DBG] IMG-20241023-WA0506.jpg: only 1 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:26.368 [INF] File: IMG-20241023-WA0506.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241023-WA0506.json
+2026-12-22 00:23:28.384 [DBG] OCR of IMG-20241024-WA0511.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:30.061 [DBG] IMG-20241024-WA0511.jpg: only 0 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:30.068 [INF] File: IMG-20241024-WA0511.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241024-WA0511.json
+2026-12-22 00:23:31.047 [DBG] OCR of IMG-20241027-WA0325.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:32.670 [DBG] IMG-20241027-WA0325.jpg: only 1 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:32.674 [INF] File: IMG-20241027-WA0325.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241027-WA0325.json
+2026-12-22 00:23:34.135 [DBG] OCR of IMG-20241103-WA0768.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:35.563 [DBG] IMG-20241103-WA0768.jpg: only 1 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:35.570 [INF] File: IMG-20241103-WA0768.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241103-WA0768.json
+2026-12-22 00:23:36.723 [DBG] OCR of IMG-20241105-WA0829.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:38.107 [DBG] IMG-20241105-WA0829.jpg: only 0 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:38.110 [INF] File: IMG-20241105-WA0829.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241105-WA0829.json
+2026-12-22 00:23:38.711 [DBG] OCR of IMG-20241106-WA1263.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:40.154 [DBG] IMG-20241106-WA1263.jpg: only 0 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:40.159 [INF] File: IMG-20241106-WA1263.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241106-WA1263.json
+2026-12-22 00:23:41.173 [DBG] OCR of IMG-20241106-WA1286.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:42.624 [DBG] IMG-20241106-WA1286.jpg: only 1 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:42.629 [INF] File: IMG-20241106-WA1286.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241106-WA1286.json
+2026-12-22 00:23:43.597 [DBG] OCR of IMG-20241107-WA0838.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:45.371 [DBG] IMG-20241107-WA0838.jpg: only 2 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:45.376 [INF] File: IMG-20241107-WA0838.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241107-WA0838.json
+2026-12-22 00:23:46.414 [DBG] OCR of IMG-20241108-WA0644.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:47.836 [DBG] IMG-20241108-WA0644.jpg: only 0 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:47.840 [INF] File: IMG-20241108-WA0644.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241108-WA0644.json
+2026-12-22 00:23:48.782 [DBG] OCR of IMG-20241110-WA0506.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:50.011 [DBG] IMG-20241110-WA0506.jpg: only 0 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:50.015 [INF] File: IMG-20241110-WA0506.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241110-WA0506.json
+2026-12-22 00:23:51.072 [DBG] OCR of IMG-20241110-WA0706.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:52.482 [DBG] IMG-20241110-WA0706.jpg: only 0 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:52.487 [INF] File: IMG-20241110-WA0706.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241110-WA0706.json
+2026-12-22 00:23:53.493 [DBG] OCR of IMG-20241112-WA0540.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:55.041 [DBG] IMG-20241112-WA0540.jpg: only 1 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:23:55.046 [INF] File: IMG-20241112-WA0540.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241112-WA0540.json
+2026-12-22 00:23:55.801 [DBG] OCR of IMG-20241115-WA0605.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:23:58.930 [DBG] IMG-20241115-WA0605.jpg: 113 readable word(s); text area 861x861 read again.
+2026-12-22 00:23:58.963 [WRN] File: IMG-20241115-WA0605.jpg | Groom: Gunturu Supt | Stage: Parse details | Not found in the profile (saved as NA): Contact number, Gothram
+2026-12-22 00:23:58.972 [INF] File: IMG-20241115-WA0605.jpg | Groom: Gunturu Supt | Result: Partial-Matching (needs review) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\22.12.2026\Gunturu Supt.json
+2026-12-22 00:24:00.783 [DBG] OCR of IMG-20241110-WA1058.jpg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-22 00:24:02.204 [DBG] IMG-20241110-WA1058.jpg: only 1 readable word(s) found in the zoomed pieces; treated as a photo.
+2026-12-22 00:24:02.208 [INF] File: IMG-20241110-WA1058.jpg | Groom: NA | Result: Photos (no bio-data found) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Photos\22.12.2026\IMG-20241110-WA1058.json
+2026-12-22 00:24:03.937 [INF] File: WhatsApp Image 2026-12-01 at 10.59.26 AM.jpeg | Groom: Balabhadruni Aakash | Result: Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching\22.12.2026\Balabhadruni Aakash.json
+2026-12-22 00:24:04.730 [INF] File: WhatsApp Image 2026-12-19 at 2.02.19 PM.jpeg | Groom: Venkata Subbarao Tavva | Result: Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching\22.12.2026\Venkata Subbarao Tavva.json
+2026-12-22 00:24:06.487 [WRN] File: WhatsApp Image 2026-12-13 at 9.01.29 PM.jpeg | Groom: NA | Stage: Parse details | Not found in the profile (saved as NA): Name, Father's name, Contact number, Address
+2026-12-22 00:24:06.501 [INF] File: WhatsApp Image 2026-12-13 at 9.01.29 PM.jpeg | Groom: NA | Result: Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching\22.12.2026\WhatsApp Image 2026-12-13 at 9.01.29 PM.json
+2026-12-22 00:24:07.656 [INF] File: WhatsApp Image 2026-12-19 at 1.57.17 PM.jpeg | Groom: Venkata Ayyappa Palakurthi | Result: Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching\22.12.2026\Venkata Ayyappa Palakurthi.json
+2026-12-22 00:24:07.673 [INF] File: WhatsApp Image 2026-12-19 at 1.58.16 PM.jpeg | Groom: Balabhadruni Aakash | Result: Duplicate of Balabhadruni Aakash | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\DuplicateProfiles\22.12.2026\Balabhadruni Aakash.json
+2026-12-22 00:24:07.673 [INF] File: WhatsApp Image 2026-12-19 at 1.58.16 PM.jpeg | Groom: Balabhadruni Aakash | Why it is a duplicate: The file is identical to the original file of 'Balabhadruni Aakash' (Matching \ 22.12.2026). | Original: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching\22.12.2026\Balabhadruni Aakash.json
+2026-12-22 00:24:09.509 [WRN] File: WhatsApp Image 2026-12-19 at 5.00.52 PM.jpeg | Groom: Appala | Stage: Parse details | Not found in the profile (saved as NA): Star, Salary
+2026-12-22 00:24:09.525 [INF] File: WhatsApp Image 2026-12-19 at 5.00.52 PM.jpeg | Groom: Appala | Result: Incompatible | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Incompatible\22.12.2026\Age\Appala.json
+2026-12-22 00:24:10.587 [WRN] File: WhatsApp Image 2026-12-13 at 8.08.00 AM (1).jpeg | Groom: OF THE GROOM : KADIMISETTY SAI BHANU TEJA | Stage: Parse details | Not found in the profile (saved as NA): Gothram
+2026-12-22 00:24:10.602 [INF] File: WhatsApp Image 2026-12-13 at 8.08.00 AM (1).jpeg | Groom: OF THE GROOM : KADIMISETTY SAI BHANU TEJA | Result: Incompatible | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Incompatible\22.12.2026\Age\OF THE GROOM _ KADIMISETTY SAI BHANU TEJA.json
+2026-12-22 00:24:11.366 [INF] File: WhatsApp Image 2026-12-19 at 8.23.09 PM.jpeg | Groom: Rayavarapu Hari Krishna | Result: Incompatible | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Incompatible\22.12.2026\Age\Rayavarapu Hari Krishna.json
+2026-12-22 00:24:12.621 [WRN] File: WhatsApp Image 2026-12-06 at 11.19.20 AM.jpeg | Groom: NA | Stage: Parse details | Not found in the profile (saved as NA): Name
+2026-12-22 00:24:12.636 [INF] File: WhatsApp Image 2026-12-06 at 11.19.20 AM.jpeg | Groom: NA | Result: Non-Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching\22.12.2026\Salary\WhatsApp Image 2026-12-06 at 11.19.20 AM.json
+2026-12-22 00:24:13.438 [WRN] File: WhatsApp Image 2026-12-13 at 8.08.00 AM.jpeg | Groom: NA | Stage: Parse details | Not found in the profile (saved as NA): Name, Salary
+2026-12-22 00:24:13.454 [INF] File: WhatsApp Image 2026-12-13 at 8.08.00 AM.jpeg | Groom: NA | Result: Partial-Matching (needs review) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\22.12.2026\WhatsApp Image 2026-12-13 at 8.08.00 AM.json
+2026-12-22 00:24:14.911 [WRN] File: WhatsApp Image 2026-12-13 at 9.03.23 PM.jpeg | Groom: SURYA MANOJ VUDDAGIRI | Stage: Parse details | Not found in the profile (saved as NA): Father's name
+2026-12-22 00:24:14.927 [INF] File: WhatsApp Image 2026-12-13 at 9.03.23 PM.jpeg | Groom: SURYA MANOJ VUDDAGIRI | Result: Non-Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching\22.12.2026\Salary\SURYA MANOJ VUDDAGIRI.json
+2026-12-22 00:24:15.544 [WRN] File: WhatsApp Image 2026-12-13 at 9.49.02 AM.jpeg | Groom: NA | Stage: Parse details | Not found in the profile (saved as NA): Name, Address, Star
+2026-12-22 00:24:15.558 [INF] File: WhatsApp Image 2026-12-13 at 9.49.02 AM.jpeg | Groom: NA | Result: Non-Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching\22.12.2026\Salary\WhatsApp Image 2026-12-13 at 9.49.02 AM.json
+2026-12-22 00:24:16.516 [WRN] File: WhatsApp Image 2026-12-13 at 12.47.21 PM.jpeg | Groom: Devathi Mani Kiran | Stage: Parse details | Not found in the profile (saved as NA): Father's name
+2026-12-22 00:24:16.530 [INF] File: WhatsApp Image 2026-12-13 at 12.47.21 PM.jpeg | Groom: Devathi Mani Kiran | Result: Partial-Matching (needs review) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\22.12.2026\Devathi Mani Kiran.json
+2026-12-22 00:24:17.365 [INF] File: WhatsApp Image 2026-12-15 at 3.37.58 PM.jpeg | Groom: Manikonda Sailesh Kumar | Result: Non-Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching\22.12.2026\Salary\Manikonda Sailesh Kumar.json
+2026-12-22 00:24:18.587 [WRN] File: WhatsApp Image 2026-12-17 at 10.36.19 AM.jpeg | Groom: NA | Stage: Parse details | Not found in the profile (saved as NA): Name, Father's name, Star, Salary
+2026-12-22 00:24:18.601 [INF] File: WhatsApp Image 2026-12-17 at 10.36.19 AM.jpeg | Groom: NA | Result: Partial-Matching (needs review) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\22.12.2026\WhatsApp Image 2026-12-17 at 10.36.19 AM.json
+2026-12-22 00:24:19.646 [INF] File: WhatsApp Image 2026-12-19 at 1.42.27 PM.jpeg | Groom: Hanuman Dileep Batchu | Result: Partial-Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\22.12.2026\Hanuman Dileep Batchu.json
+2026-12-22 00:24:20.675 [WRN] File: WhatsApp Image 2026-12-19 at 1.59.45 PM.jpeg | Groom: GRANDHE SUNDEEP KUMAR | Stage: Parse details | Not found in the profile (saved as NA): Father's name, Address, Star
+2026-12-22 00:24:20.692 [INF] File: WhatsApp Image 2026-12-19 at 1.59.45 PM.jpeg | Groom: GRANDHE SUNDEEP KUMAR | Result: Partial-Matching (needs review) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\22.12.2026\GRANDHE SUNDEEP KUMAR.json
+2026-12-22 00:24:21.539 [WRN] File: Akula Venkata Sai Sasidhar Saketh_Biodata (1).pdf | Groom: Akula Venkata Sai Sasidhar Saketh | Stage: Parse details | Not found in the profile (saved as NA): Gothram, Salary
+2026-12-22 00:24:21.560 [INF] File: Akula Venkata Sai Sasidhar Saketh_Biodata (1).pdf | Groom: Akula Venkata Sai Sasidhar Saketh | Result: Partial-Matching (needs review) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\22.12.2026\Akula Venkata Sai Sasidhar Saketh.json
+2026-12-22 00:24:21.561 [INF] Done: 4 matching, 8 partial, 4 non-matching, 3 incompatible, 1 duplicate, 30 photo(s), 12 needs review, 0 left in the input folder
+2026-12-22 00:29:51.280 [INF] Moved profile NA from Needs Review to Non-Matching
+2026-12-22 00:30:02.165 [INF] Moved profile NA from Needs Review to Incompatible

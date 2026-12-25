@@ -1,0 +1,120 @@
+2026-12-19 15:22:14.981 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-19 15:22:15.971 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-19 15:22:15.972 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-19 15:22:15.972 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-19 15:22:15.972 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-19 15:22:15.972 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-19 15:22:15.972 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-19 15:22:15.972 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-19 15:22:15.972 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-19 15:22:15.972 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-19 15:22:15.972 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-19 15:22:15.972 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-19 15:22:18.608 [INF] Bride profile read from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg (OCR psm=6) and saved to E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json
+2026-12-19 15:25:52.123 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-19 15:25:53.438 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-19 15:25:53.438 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-19 15:25:53.438 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-19 15:25:53.438 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-19 15:25:53.438 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-19 15:25:53.438 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-19 15:25:53.438 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-19 15:25:53.438 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-19 15:25:53.438 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-19 15:25:53.438 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-19 15:25:53.438 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-19 15:25:53.469 [INF] Loaded bride details from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json
+2026-12-19 15:27:52.673 [INF] Processing 3 file(s) from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-19 15:27:54.826 [INF] File: WhatsApp Image 2026-12-19 at 1.57.17 PM.jpeg | Groom: Venkata Ayyappa Palakurthi | Result: Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching\19.12.2026\Venkata Ayyappa Palakurthi.json
+2026-12-19 15:27:57.705 [INF] File: WhatsApp Image 2026-12-19 at 1.58.16 PM.jpeg | Groom: Balabhadruni Aakash | Result: Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching\19.12.2026\Balabhadruni Aakash.json
+2026-12-19 15:27:59.142 [INF] File: WhatsApp Image 2026-12-19 at 2.02.19 PM.jpeg | Groom: Venkata Subbarao Tavva | Result: Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching\19.12.2026\Venkata Subbarao Tavva.json
+2026-12-19 15:27:59.144 [INF] Done: 3 matching, 0 partial, 0 non-matching, 0 failed
+2026-12-19 15:31:17.901 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-19 15:31:18.326 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-19 15:31:18.326 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-19 15:31:18.326 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-19 15:31:18.326 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-19 15:31:18.326 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-19 15:31:18.326 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-19 15:31:18.326 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-19 15:31:18.326 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-19 15:31:18.326 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-19 15:31:18.326 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-19 15:31:18.326 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-19 15:31:18.349 [INF] Loaded bride details from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json
+2026-12-19 15:31:20.041 [INF] Processing 0 file(s) from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-19 15:31:20.042 [INF] Done: 0 matching, 0 partial, 0 non-matching, 0 failed
+2026-12-19 21:58:16.093 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-19 21:58:16.565 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-19 21:58:16.565 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-19 21:58:16.565 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-19 21:58:16.565 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-19 21:58:16.565 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-19 21:58:16.565 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-19 21:58:16.565 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-19 21:58:16.565 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-19 21:58:16.565 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-19 21:58:16.565 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-19 21:58:16.565 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-19 21:58:16.594 [INF] Loaded bride details from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json
+2026-12-19 22:46:53.239 [INF] Processing 8 file(s) from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-19 22:46:55.863 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-19 22:46:58.092 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-19 22:46:59.509 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-19 22:46:59.540 [WRN] File: WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg | Groom: NA | Stage: Parse details | Not found in the profile (saved as NA): Name, Father's name, Address, Star, Gothram, Salary
+2026-12-19 22:46:59.541 [ERR] File: WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg | Groom: NA | Stage: Parse details | Error: No profile details could be recognised in the file (no field labels found).
+System.IO.InvalidDataException: No profile details could be recognised in the file (no field labels found).
+   at ProfileMatcher.Core.Services.ProcessingService.ProcessFile(String file, ProfileMatcherEngine engine) in D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\Services\ProcessingService.cs:line 92
+2026-12-19 22:47:01.457 [WRN] File: WhatsApp Image 2026-12-13 at 8.08.00 AM (1).jpeg | Groom: OF THE GROOM : KADIMISETTY SAI BHANU TEJA | Stage: Parse details | Not found in the profile (saved as NA): Address, Gothram, Salary
+2026-12-19 22:47:01.520 [INF] File: WhatsApp Image 2026-12-13 at 8.08.00 AM (1).jpeg | Groom: OF THE GROOM : KADIMISETTY SAI BHANU TEJA | Result: Partial-Matching (needs review) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\19.12.2026\OF THE GROOM _ KADIMISETTY SAI BHANU TEJA.json
+2026-12-19 22:47:02.953 [WRN] File: WhatsApp Image 2026-12-13 at 8.08.00 AM.jpeg | Groom: NA | Stage: Parse details | Not found in the profile (saved as NA): Name, Salary
+2026-12-19 22:47:03.012 [INF] File: WhatsApp Image 2026-12-13 at 8.08.00 AM.jpeg | Groom: NA | Result: Partial-Matching (needs review) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\19.12.2026\WhatsApp Image 2026-12-13 at 8.08.00 AM.json
+2026-12-19 22:47:05.509 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-19 22:47:08.236 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-19 22:47:10.816 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-19 22:47:10.816 [WRN] File: WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg | Groom: NA | Stage: Parse details | Not found in the profile (saved as NA): Name, Father's name, Address, Star, Gothram, Salary
+2026-12-19 22:47:10.817 [ERR] File: WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg | Groom: NA | Stage: Parse details | Error: No profile details could be recognised in the file (no field labels found).
+System.IO.InvalidDataException: No profile details could be recognised in the file (no field labels found).
+   at ProfileMatcher.Core.Services.ProcessingService.ProcessFile(String file, ProfileMatcherEngine engine) in D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\Services\ProcessingService.cs:line 92
+2026-12-19 22:47:13.852 [WRN] File: WhatsApp Image 2026-12-13 at 9.01.29 PM.jpeg | Groom: NA | Stage: Parse details | Not found in the profile (saved as NA): Name, Father's name, Contact number, Address
+2026-12-19 22:47:13.897 [INF] File: WhatsApp Image 2026-12-13 at 9.01.29 PM.jpeg | Groom: NA | Result: Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching\19.12.2026\WhatsApp Image 2026-12-13 at 9.01.29 PM.json
+2026-12-19 22:47:16.376 [WRN] File: WhatsApp Image 2026-12-13 at 9.03.23 PM.jpeg | Groom: SURYA MANOJ VUDDAGIRI | Stage: Parse details | Not found in the profile (saved as NA): Father's name
+2026-12-19 22:47:16.419 [INF] File: WhatsApp Image 2026-12-13 at 9.03.23 PM.jpeg | Groom: SURYA MANOJ VUDDAGIRI | Result: Partial-Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\19.12.2026\SURYA MANOJ VUDDAGIRI.json
+2026-12-19 22:47:17.363 [WRN] File: WhatsApp Image 2026-12-13 at 9.49.02 AM.jpeg | Groom: NA | Stage: Parse details | Not found in the profile (saved as NA): Name, Address, Star, Gothram
+2026-12-19 22:47:17.407 [INF] File: WhatsApp Image 2026-12-13 at 9.49.02 AM.jpeg | Groom: NA | Result: Partial-Matching (needs review) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\19.12.2026\WhatsApp Image 2026-12-13 at 9.49.02 AM.json
+2026-12-19 22:47:19.285 [WRN] File: WhatsApp Image 2026-12-17 at 10.36.19 AM.jpeg | Groom: NA | Stage: Parse details | Not found in the profile (saved as NA): Name, Father's name, Star, Gothram, Salary
+2026-12-19 22:47:19.349 [INF] File: WhatsApp Image 2026-12-17 at 10.36.19 AM.jpeg | Groom: NA | Result: Partial-Matching (needs review) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\19.12.2026\WhatsApp Image 2026-12-17 at 10.36.19 AM.json
+2026-12-19 22:47:19.351 [INF] Done: 1 matching, 5 partial, 0 non-matching, 2 failed
+2026-12-19 23:17:18.169 [INF] Processing 4 file(s) from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-19 23:17:19.902 [WRN] File: WhatsApp Image 2026-12-13 at 12.47.21 PM.jpeg | Groom: Devathi Mani Kiran | Stage: Parse details | Not found in the profile (saved as NA): Father's name
+2026-12-19 23:17:19.964 [INF] File: WhatsApp Image 2026-12-13 at 12.47.21 PM.jpeg | Groom: Devathi Mani Kiran | Result: Partial-Matching | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\19.12.2026\Devathi Mani Kiran.json
+2026-12-19 23:17:21.897 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-19 23:17:24.105 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-19 23:17:25.501 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-19 23:17:25.502 [WRN] File: WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg | Groom: NA | Stage: Parse details | Not found in the profile (saved as NA): Name, Father's name, Address, Star, Gothram, Salary
+2026-12-19 23:17:25.502 [ERR] File: WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg | Groom: NA | Stage: Parse details | Error: No profile details could be recognised in the file (no field labels found).
+System.IO.InvalidDataException: No profile details could be recognised in the file (no field labels found).
+   at ProfileMatcher.Core.Services.ProcessingService.ProcessFile(String file, ProfileMatcherEngine engine) in D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\Services\ProcessingService.cs:line 92
+2026-12-19 23:17:28.007 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg with OCR psm=6 found only 0 labels; trying another setting.
+2026-12-19 23:17:30.734 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg with OCR psm=6 inverted found only 0 labels; trying another setting.
+2026-12-19 23:17:33.234 [DBG] OCR of WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg with OCR psm=4 found only 0 labels; trying another setting.
+2026-12-19 23:17:33.234 [WRN] File: WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg | Groom: NA | Stage: Parse details | Not found in the profile (saved as NA): Name, Father's name, Address, Star, Gothram, Salary
+2026-12-19 23:17:33.234 [ERR] File: WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg | Groom: NA | Stage: Parse details | Error: No profile details could be recognised in the file (no field labels found).
+System.IO.InvalidDataException: No profile details could be recognised in the file (no field labels found).
+   at ProfileMatcher.Core.Services.ProcessingService.ProcessFile(String file, ProfileMatcherEngine engine) in D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\Services\ProcessingService.cs:line 92
+2026-12-19 23:17:36.312 [WRN] File: WhatsApp Image 2026-12-19 at 5.00.52 PM.jpeg | Groom: Appala | Stage: Parse details | Not found in the profile (saved as NA): Star, Salary
+2026-12-19 23:17:36.350 [INF] File: WhatsApp Image 2026-12-19 at 5.00.52 PM.jpeg | Groom: Appala | Result: Partial-Matching (needs review) | Saved: E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching\19.12.2026\Appala.json
+2026-12-19 23:17:36.350 [INF] Done: 0 matching, 2 partial, 0 non-matching, 2 failed
+2026-12-19 23:27:58.271 [INF] Profile Matcher starting. Settings: D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.App\bin\Debug\net10.0-windows\appsettings.json
+2026-12-19 23:27:58.879 [INF] Setup check OK: Bride details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details
+2026-12-19 23:27:58.879 [INF] Setup check OK: Input groom details folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Input_Groom_Details
+2026-12-19 23:27:58.879 [INF] Setup check OK: Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Matching
+2026-12-19 23:27:58.879 [INF] Setup check OK: Non-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Non-Matching
+2026-12-19 23:27:58.879 [INF] Setup check OK: Partial-Matching folder - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Partial-Matching
+2026-12-19 23:27:58.879 [INF] Setup check OK: Tesseract OCR - C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-12-19 23:27:58.879 [INF] Setup check OK: OCR language 'eng' - C:\Program Files\Tesseract-OCR\tessdata\eng.traineddata
+2026-12-19 23:27:58.879 [INF] Setup check OK: OCR language 'tel' - C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata
+2026-12-19 23:27:58.880 [INF] Setup check OK: Bride profile file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\BrideProfileDetails.jpeg
+2026-12-19 23:27:58.880 [INF] Setup check OK: Matching stars file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingStarDetails.json
+2026-12-19 23:27:58.880 [INF] Setup check OK: Matching criteria file - E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\matchingCriteria.json
+2026-12-19 23:27:58.907 [INF] Loaded bride details from E:\OneDrive - Philips\Personal\Sis_Profiles_AI\Bride_Details\Bride_Details.json

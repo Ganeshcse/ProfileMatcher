@@ -1,0 +1,352 @@
+<Window x:Class="ProfileMatcher.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:ProfileMatcher.App"
+        Title="Profile Matcher" Width="1360" Height="840" MinWidth="1000" MinHeight="600"
+        WindowStartupLocation="CenterScreen" FontFamily="Segoe UI" FontSize="13"
+        Loaded="Window_Loaded">
+    <DockPanel>
+
+        <!-- Top bar -->
+        <Border DockPanel.Dock="Top" Background="#F2F4F7" Padding="10,8" BorderBrush="#D0D5DD" BorderThickness="0,0,0,1">
+            <DockPanel LastChildFill="True">
+                <StackPanel DockPanel.Dock="Left" Orientation="Horizontal" VerticalAlignment="Center">
+                    <Button x:Name="SyncBrideButton" Content="Sync Bride Details" Click="SyncBride_Click"
+                            ToolTip="Read the bride profile again and rewrite Bride_Details.json" />
+                    <Button x:Name="ProcessButton" Content="Process Input Folder" Click="Process_Click" FontWeight="SemiBold"
+                            ToolTip="Read every groom profile in the input folder, compare and move it" />
+                    <Button x:Name="RefreshButton" Content="Refresh" Click="Refresh_Click" />
+                    <Button Content="Open Log Folder" Click="OpenLog_Click" />
+                </StackPanel>
+                <TextBlock x:Name="BrideSummary" Margin="16,0,0,0" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"
+                           Foreground="#344054" />
+            </DockPanel>
+        </Border>
+
+        <!-- Status bar -->
+        <StatusBar DockPanel.Dock="Bottom">
+            <StatusBarItem>
+                <TextBlock x:Name="StatusText" Text="Starting..." />
+            </StatusBarItem>
+            <StatusBarItem HorizontalAlignment="Right">
+                <ProgressBar x:Name="Busy" Width="160" Height="12" IsIndeterminate="True" Visibility="Collapsed" />
+            </StatusBarItem>
+        </StatusBar>
+
+        <TabControl x:Name="MainTabs" Margin="8">
+
+            <!-- ============ Profiles ============ -->
+            <TabItem Header="Profiles">
+                <Grid Margin="6">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1.25*" MinWidth="420" />
+                        <ColumnDefinition Width="6" />
+                        <ColumnDefinition Width="1*" MinWidth="420" />
+                    </Grid.ColumnDefinitions>
+
+                    <!-- List -->
+                    <DockPanel Grid.Column="0">
+                        <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,6">
+                            <StackPanel Orientation="Horizontal" Margin="0,0,14,4">
+                                <TextBlock Text="Folder:" VerticalAlignment="Center" Margin="0,0,6,0" />
+                                <ComboBox x:Name="FilterBox" Width="150" SelectedIndex="0" SelectionChanged="Category_Changed">
+                                    <ComboBoxItem Content="All" Tag="" />
+                                    <ComboBoxItem Content="Matching" Tag="Matching" />
+                                    <ComboBoxItem Content="Partial-Matching" Tag="PartialMatching" />
+                                    <ComboBoxItem Content="Non-Matching" Tag="NonMatching" />
+                                    <ComboBoxItem Content="Incompatible" Tag="Incompatible" />
+                                    <ComboBoxItem Content="Needs Review" Tag="NeedsReview" />
+                                    <ComboBoxItem Content="Photos" Tag="Photos" />
+                                    <ComboBoxItem Content="Duplicate" Tag="Duplicate" />
+                                </ComboBox>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0,0,14,4">
+                                <TextBlock Text="Sub-folder:" VerticalAlignment="Center" Margin="0,0,6,0" />
+                                <ComboBox x:Name="SubFolderBox" Width="170" DisplayMemberPath="Text" SelectionChanged="SubFolder_Changed"
+                                          ToolTip="The date folders that exist under the selected folder" />
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0,0,14,4">
+                                <TextBlock x:Name="GroupLabel" Text="Reason:" VerticalAlignment="Center" Margin="0,0,6,0" />
+                                <ComboBox x:Name="GroupFilterBox" Width="170" DisplayMemberPath="Text" SelectionChanged="Filter_Changed" IsEnabled="False"
+                                          ToolTip="Available for Non-Matching (Gothrams, Salary), Incompatible (Age, Gender) and Needs Review (why the file could not be read)" />
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0,0,0,4">
+                                <TextBlock Text="Search:" VerticalAlignment="Center" Margin="0,0,6,0" />
+                                <TextBox x:Name="SearchBox" Width="150" TextChanged="Filter_Changed" />
+                            </StackPanel>
+                        </WrapPanel>
+                        <TextBlock x:Name="CountText" DockPanel.Dock="Bottom" Margin="0,6,0,0" Foreground="#667085" />
+                        <ListView x:Name="ProfileList" SelectionMode="Extended" SelectionChanged="ProfileList_SelectionChanged"
+                                  GridViewColumnHeader.Click="Header_Click">
+                            <ListView.View>
+                                <GridView>
+                                    <GridViewColumn Header="Processed" Width="135" DisplayMemberBinding="{Binding ProcessedText}" />
+                                    <GridViewColumn Header="Name" Width="160" DisplayMemberBinding="{Binding Name}" />
+                                    <GridViewColumn Header="Folder" Width="105" DisplayMemberBinding="{Binding Folder}" />
+                                    <GridViewColumn Header="Sub-folder" Width="85" DisplayMemberBinding="{Binding SubFolder}" />
+                                    <GridViewColumn Header="Reason" Width="95" DisplayMemberBinding="{Binding Group}" />
+                                    <GridViewColumn Header="Star" Width="85" DisplayMemberBinding="{Binding Star}" />
+                                    <GridViewColumn Header="Salary" Width="80" DisplayMemberBinding="{Binding Salary}" />
+                                    <GridViewColumn Header="Location" Width="100" DisplayMemberBinding="{Binding Distance}" />
+                                    <GridViewColumn Header="Duplicate of" Width="130" DisplayMemberBinding="{Binding DuplicateOf}" />
+                                    <GridViewColumn Header="" Width="55" DisplayMemberBinding="{Binding Review}" />
+                                </GridView>
+                            </ListView.View>
+                        </ListView>
+                    </DockPanel>
+
+                    <GridSplitter Grid.Column="1" HorizontalAlignment="Stretch" Background="#E4E7EC" />
+
+                    <!-- Details -->
+                    <Grid Grid.Column="2" x:Name="DetailsPanel" Margin="6,0,0,0" IsEnabled="False">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="*" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+
+                        <StackPanel Grid.Row="0" Margin="0,0,0,6">
+                            <TextBlock x:Name="DetailName" FontSize="20" FontWeight="SemiBold" Text="Select a profile" />
+                            <TextBlock x:Name="DetailSub" Foreground="#667085" TextWrapping="Wrap" />
+                            <WrapPanel x:Name="QuickMovePanel" Margin="0,8,0,0" Visibility="Collapsed">
+                                <Button x:Name="BtnMatching" Content="Matching" Tag="Matching" Click="QuickMove_Click" Background="#D1FADF"
+                                        ToolTip="Move to the Matching folder" />
+                                <Button x:Name="BtnNonMatching" Content="Non-Matching" Tag="NonMatching" Click="QuickMove_Click" Background="#FEE4E2"
+                                        ToolTip="Move to the Non-Matching folder" />
+                                <Button x:Name="BtnPartialMatching" Content="Partial-Matching" Tag="PartialMatching" Click="QuickMove_Click" Background="#FEF0C7"
+                                        ToolTip="Move to the Partial-Matching folder" />
+                                <Button x:Name="BtnIncompatible" Content="Incompatible" Tag="Incompatible" Click="QuickMove_Click" Background="#EAECF0"
+                                        ToolTip="Move to the Incompatible folder (age or gender rule not met)" />
+                                <Button x:Name="BtnPhotos" Content="Photos" Tag="Photos" Click="QuickMove_Click" Background="#D1E9FF"
+                                        ToolTip="This is only a photo: move it to the Photos folder" />
+                                <Button x:Name="BtnNeedsReview" Content="Needs Review" Tag="NeedsReview" Click="QuickMove_Click" Background="#E9D7FE"
+                                        ToolTip="This is a bio-data that was taken for a photo: move it back to Needs Review" />
+                            </WrapPanel>
+                        </StackPanel>
+
+                        <TabControl x:Name="DetailTabs" Grid.Row="1">
+                            <TabItem x:Name="DetailsTabItem" Header="Details">
+                                <DockPanel>
+                                    <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" Margin="0,6,0,0">
+                                        <Button Content="View original file" Click="OpenSource_Click" ToolTip="Open the original file with the program Windows uses for it" />
+                                        <Button Content="View folder" Click="OpenFolder_Click" ToolTip="Show the file in Windows Explorer" />
+                                        <Button x:Name="GoOriginalButton" Content="Go to original profile" Click="GoOriginal_Click" Visibility="Collapsed"
+                                                ToolTip="Show the profile this one is a duplicate of" />
+                                    </StackPanel>
+                                    <ListView x:Name="DetailList" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                                        <ListView.View>
+                                            <GridView>
+                                                <GridViewColumn Header="Field" Width="150" DisplayMemberBinding="{Binding Key}" />
+                                                <GridViewColumn Header="Value" Width="420">
+                                                    <GridViewColumn.CellTemplate>
+                                                        <DataTemplate>
+                                                            <TextBlock Text="{Binding Value}" TextWrapping="Wrap" Width="400" />
+                                                        </DataTemplate>
+                                                    </GridViewColumn.CellTemplate>
+                                                </GridViewColumn>
+                                            </GridView>
+                                        </ListView.View>
+                                    </ListView>
+                                </DockPanel>
+                            </TabItem>
+
+                            <TabItem x:Name="MatchTabItem" Header="Match result">
+                                <DockPanel>
+                                    <TextBox x:Name="RemarksText" DockPanel.Dock="Bottom" IsReadOnly="True" TextWrapping="Wrap" BorderThickness="0"
+                                             Background="Transparent" Margin="0,8,0,0" />
+                                    <ListView x:Name="CriteriaList">
+                                        <ListView.View>
+                                            <GridView>
+                                                <GridViewColumn Header="Criterion" Width="90" DisplayMemberBinding="{Binding Name}" />
+                                                <GridViewColumn Header="Result" Width="95" DisplayMemberBinding="{Binding Result}" />
+                                                <GridViewColumn Header="Why" Width="380">
+                                                    <GridViewColumn.CellTemplate>
+                                                        <DataTemplate>
+                                                            <TextBlock Text="{Binding Detail}" TextWrapping="Wrap" Width="360" />
+                                                        </DataTemplate>
+                                                    </GridViewColumn.CellTemplate>
+                                                </GridViewColumn>
+                                            </GridView>
+                                        </ListView.View>
+                                    </ListView>
+                                </DockPanel>
+                            </TabItem>
+
+                            <TabItem x:Name="OriginalTabItem" Header="Original">
+                                <local:ImageViewerControl x:Name="Viewer" PopupRequested="Viewer_PopupRequested" />
+                            </TabItem>
+                        </TabControl>
+
+                        <StackPanel Grid.Row="2">
+                            <GroupBox x:Name="NotesGroup" Header="Notes">
+                                <DockPanel>
+                                    <Button DockPanel.Dock="Right" Content="Save notes" VerticalAlignment="Bottom" Margin="8,0,0,0" Click="SaveNotes_Click" />
+                                    <TextBox x:Name="NotesBox" Height="64" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" />
+                                </DockPanel>
+                            </GroupBox>
+                            <GroupBox x:Name="MoveGroup" Header="Move to folder">
+                                <WrapPanel>
+                                    <ComboBox x:Name="MoveBox" Width="170" Margin="0,0,8,0" />
+                                    <Button Content="Save and move" Click="Move_Click" Margin="0" />
+                                    <Button x:Name="MarkDuplicateButton" Content="Mark as Duplicate" Click="MarkDuplicate_Click" Margin="16,0,0,0"
+                                            ToolTip="Move this profile to the DuplicateProfiles folder. The original profile is not linked." />
+                                    <TextBlock Text="Notes and follow-ups are kept." Foreground="#667085" Margin="12,0,0,0" VerticalAlignment="Center" />
+                                </WrapPanel>
+                            </GroupBox>
+                            <GroupBox x:Name="FollowGroup" Header="Follow-up">
+                                <StackPanel Orientation="Horizontal">
+                                    <DatePicker x:Name="FollowDate" Width="130" Margin="0,0,8,0" />
+                                    <TextBox x:Name="FollowNote" Width="250" Margin="0,0,8,0" ToolTip="What to follow up on (optional)" />
+                                    <Button Content="Add follow-up" Click="AddFollowUp_Click" Margin="0" />
+                                </StackPanel>
+                            </GroupBox>
+                        </StackPanel>
+                    </Grid>
+                </Grid>
+            </TabItem>
+
+            <!-- ============ Follow-ups ============ -->
+            <TabItem x:Name="FollowUpTab" Header="Follow-ups">
+                <DockPanel Margin="6">
+                    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,6">
+                        <Button Content="Mark done" Click="FollowDone_Click" />
+                        <Button Content="Delete" Click="FollowDelete_Click" />
+                        <Button Content="Go to profile" Click="FollowGoTo_Click" />
+                        <CheckBox x:Name="ShowDoneBox" Content="Show completed" VerticalAlignment="Center" Margin="12,0,0,0"
+                                  Checked="ShowDone_Changed" Unchecked="ShowDone_Changed" />
+                    </StackPanel>
+                    <DataGrid x:Name="FollowGrid" AutoGenerateColumns="False" IsReadOnly="True" SelectionMode="Single"
+                              HeadersVisibility="Column" GridLinesVisibility="Horizontal" CanUserAddRows="False"
+                              MouseDoubleClick="FollowGoTo_Click">
+                        <DataGrid.RowStyle>
+                            <Style TargetType="DataGridRow">
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding IsOverdue}" Value="True">
+                                        <Setter Property="Foreground" Value="#B42318" />
+                                        <Setter Property="FontWeight" Value="SemiBold" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding IsToday}" Value="True">
+                                        <Setter Property="Foreground" Value="#B54708" />
+                                        <Setter Property="FontWeight" Value="SemiBold" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Done}" Value="True">
+                                        <Setter Property="Foreground" Value="#98A2B3" />
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </DataGrid.RowStyle>
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Date" Binding="{Binding DateText}" Width="100" />
+                            <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="90" />
+                            <DataGridTextColumn Header="Profile" Binding="{Binding ProfileName}" Width="220" />
+                            <DataGridTextColumn Header="Folder" Binding="{Binding Folder}" Width="120" />
+                            <DataGridTextColumn Header="Note" Binding="{Binding Note}" Width="*" />
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+            </TabItem>
+
+            <!-- ============ Logs ============ -->
+            <TabItem x:Name="LogsTab" Header="Logs">
+                <DockPanel Margin="6">
+                    <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,6">
+                        <TextBlock Text="Log file:" VerticalAlignment="Center" Margin="0,0,6,0" />
+                        <ComboBox x:Name="LogFileBox" Width="300" DisplayMemberPath="Text" Margin="0,0,8,0" SelectionChanged="LogFile_Changed" />
+                        <Button Content="Browse..." Click="LogBrowse_Click" ToolTip="Open any .log or .txt file" />
+                        <Button Content="Reload" Click="LogReload_Click" />
+                        <Button Content="Open in Notepad" Click="LogNotepad_Click" />
+                        <Button Content="Open log folder" Click="OpenLog_Click" />
+                    </WrapPanel>
+                    <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,6">
+                        <TextBlock Text="Show:" VerticalAlignment="Center" Margin="0,0,10,0" />
+                        <CheckBox x:Name="LogShowError" Content="Errors" IsChecked="True" VerticalAlignment="Center" Margin="0,0,14,0"
+                                  Foreground="#B42318" FontWeight="SemiBold" Checked="LogFilter_Changed" Unchecked="LogFilter_Changed" />
+                        <CheckBox x:Name="LogShowWarning" Content="Warnings" IsChecked="True" VerticalAlignment="Center" Margin="0,0,14,0"
+                                  Foreground="#B54708" FontWeight="SemiBold" Checked="LogFilter_Changed" Unchecked="LogFilter_Changed" />
+                        <CheckBox x:Name="LogShowInfo" Content="Info" IsChecked="True" VerticalAlignment="Center" Margin="0,0,14,0"
+                                  Checked="LogFilter_Changed" Unchecked="LogFilter_Changed" />
+                        <CheckBox x:Name="LogShowDebug" Content="Debug" IsChecked="False" VerticalAlignment="Center" Margin="0,0,20,0"
+                                  Foreground="#667085" Checked="LogFilter_Changed" Unchecked="LogFilter_Changed" />
+                        <TextBlock Text="Search:" VerticalAlignment="Center" Margin="0,0,6,0" />
+                        <TextBox x:Name="LogSearchBox" Width="220" TextChanged="LogFilter_Changed" ToolTip="Searches file name, groom name, stage and message" />
+                        <Button Content="Clear" Click="LogClear_Click" Margin="8,0,0,0" />
+                    </WrapPanel>
+                    <TextBlock x:Name="LogSummary" DockPanel.Dock="Top" Margin="0,0,0,6" Foreground="#344054" />
+                    <TextBox x:Name="LogDetail" DockPanel.Dock="Bottom" Height="100" IsReadOnly="True" TextWrapping="Wrap"
+                             VerticalScrollBarVisibility="Auto" FontFamily="Consolas" Margin="0,6,0,0" />
+                    <DataGrid x:Name="LogGrid" AutoGenerateColumns="False" IsReadOnly="True" SelectionMode="Single"
+                              HeadersVisibility="Column" GridLinesVisibility="Horizontal" CanUserAddRows="False"
+                              SelectionChanged="LogGrid_SelectionChanged">
+                        <DataGrid.RowStyle>
+                            <Style TargetType="DataGridRow">
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding LevelText}" Value="Error">
+                                        <Setter Property="Background" Value="#FEF3F2" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding LevelText}" Value="Warning">
+                                        <Setter Property="Background" Value="#FFFAEB" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding LevelText}" Value="Debug">
+                                        <Setter Property="Foreground" Value="#98A2B3" />
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </DataGrid.RowStyle>
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Time" Binding="{Binding TimeText}" Width="135" />
+                            <DataGridTextColumn Header="Level" Binding="{Binding LevelText}" Width="65" />
+                            <DataGridTextColumn Header="File" Binding="{Binding File}" Width="190" />
+                            <DataGridTextColumn Header="Groom" Binding="{Binding Groom}" Width="150" />
+                            <DataGridTextColumn Header="Stage" Binding="{Binding Stage}" Width="130" />
+                            <DataGridTextColumn Header="Result" Binding="{Binding Result}" Width="110" />
+                            <DataGridTextColumn Header="Message" Binding="{Binding Message}" Width="*">
+                                <DataGridTextColumn.ElementStyle>
+                                    <Style TargetType="TextBlock">
+                                        <Setter Property="TextWrapping" Value="Wrap" />
+                                    </Style>
+                                </DataGridTextColumn.ElementStyle>
+                            </DataGridTextColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+            </TabItem>
+
+            <!-- ============ Setup checks ============ -->
+            <TabItem Header="Setup checks">
+                <DockPanel Margin="6">
+                    <Button DockPanel.Dock="Top" Content="Check again" HorizontalAlignment="Left" Margin="0,0,0,6" Click="RecheckSetup_Click" />
+                    <ListView x:Name="CheckList">
+                        <ListView.View>
+                            <GridView>
+                                <GridViewColumn Header="Check" Width="220" DisplayMemberBinding="{Binding Name}" />
+                                <GridViewColumn Header="Result" Width="70">
+                                    <GridViewColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <TextBlock>
+                                                <TextBlock.Style>
+                                                    <Style TargetType="TextBlock">
+                                                        <Setter Property="Text" Value="OK" />
+                                                        <Setter Property="Foreground" Value="#067647" />
+                                                        <Style.Triggers>
+                                                            <DataTrigger Binding="{Binding Ok}" Value="False">
+                                                                <Setter Property="Text" Value="Problem" />
+                                                                <Setter Property="Foreground" Value="#B42318" />
+                                                                <Setter Property="FontWeight" Value="SemiBold" />
+                                                            </DataTrigger>
+                                                        </Style.Triggers>
+                                                    </Style>
+                                                </TextBlock.Style>
+                                            </TextBlock>
+                                        </DataTemplate>
+                                    </GridViewColumn.CellTemplate>
+                                </GridViewColumn>
+                                <GridViewColumn Header="Details" Width="480" DisplayMemberBinding="{Binding Message}" />
+                                <GridViewColumn Header="What to do" Width="420" DisplayMemberBinding="{Binding Recommendation}" />
+                            </GridView>
+                        </ListView.View>
+                    </ListView>
+                </DockPanel>
+            </TabItem>
+        </TabControl>
+    </DockPanel>
+</Window>

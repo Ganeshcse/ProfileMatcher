@@ -1,0 +1,13 @@
+D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\bin\Release\net10.0-windows\ProfileMatcher.Core.deps.json
+D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\bin\Release\net10.0-windows\ProfileMatcher.Core.dll
+D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\bin\Release\net10.0-windows\ProfileMatcher.Core.pdb
+D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\obj\Release\net10.0-windows\ProfileMatcher.Core.csproj.AssemblyReference.cache
+D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\obj\Release\net10.0-windows\ProfileMatcher.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\obj\Release\net10.0-windows\ProfileMatcher.Core.AssemblyInfoInputs.cache
+D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\obj\Release\net10.0-windows\ProfileMatcher.Core.AssemblyInfo.cs
+D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\obj\Release\net10.0-windows\ProfileMatcher.Core.csproj.CoreCompileInputs.cache
+D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\obj\Release\net10.0-windows\ProfileMatcher.Core.dll
+D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\obj\Release\net10.0-windows\refint\ProfileMatcher.Core.dll
+D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\obj\Release\net10.0-windows\ProfileMatcher.Core.pdb
+D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\obj\Release\net10.0-windows\ref\ProfileMatcher.Core.dll
+D:\GitHubRepos\ProfileMatcher\src\ProfileMatcher.Core\obj\Release\net10.0-windows\ProfileM.EFC884E8.Up2Date

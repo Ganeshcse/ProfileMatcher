@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ProfileMatcher.App/ProfileMatcher.App.csproj" />
+    <Project Path="src/ProfileMatcher.Core/ProfileMatcher.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ProfileMatcher.Tests/ProfileMatcher.Tests.csproj" />
+  </Folder>
+</Solution>

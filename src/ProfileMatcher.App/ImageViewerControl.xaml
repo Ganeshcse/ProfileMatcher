@@ -1,0 +1,25 @@
+<UserControl x:Class="ProfileMatcher.App.ImageViewerControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <DockPanel>
+        <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,4" x:Name="Bar" IsEnabled="False">
+            <Button Content="Fit to window" Click="Fit_Click" ToolTip="Show the whole image in the available space" />
+            <Button Content="Enlarge (100%)" Click="Actual_Click"
+                    ToolTip="Show the image at full size. Use the horizontal and vertical scroll bars to move around. Ctrl + mouse wheel zooms." />
+            <Button Content="&#8722;" Width="30" Padding="0,5" Click="ZoomOut_Click" ToolTip="Zoom out" />
+            <Button Content="+" Width="30" Padding="0,5" Click="ZoomIn_Click" ToolTip="Zoom in" />
+            <TextBlock x:Name="ZoomText" VerticalAlignment="Center" Margin="4,0,12,0" Foreground="#667085" MinWidth="60" />
+            <Button x:Name="PopupButton" Content="Open in popup window" Click="Popup_Click"
+                    ToolTip="Open the image in its own window that can be moved, resized and kept beside this one" />
+        </WrapPanel>
+        <Grid>
+            <ScrollViewer x:Name="Scroller" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Disabled"
+                          PreviewMouseWheel="Scroller_PreviewMouseWheel" Background="#F8F9FB">
+                <Image x:Name="Img" Stretch="Uniform" StretchDirection="DownOnly" RenderOptions.BitmapScalingMode="HighQuality"
+                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </ScrollViewer>
+            <TextBlock x:Name="Message" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#667085"
+                       TextAlignment="Center" TextWrapping="Wrap" Margin="20" />
+        </Grid>
+    </DockPanel>
+</UserControl>
