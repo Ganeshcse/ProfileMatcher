@@ -1,0 +1,97 @@
+{
+  "ProfileId": "06335cec-9fc2-4ea0-ba0e-56db86313e67",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-13 at 9.49.02 AM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-13 at 9.49.02 AM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "E05F14909D33C6E8947D4F4B22B3CA1D540B4404C5708EF53C0E415D11949E77",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:15.5439158+05:30",
+  "Match": {
+    "Category": "NonMatching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Pass",
+        "Detail": "Groom born 07-12-1992, 486 day(s) older than the bride (07-04-1994); at least 1 day(s) are needed."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Unknown",
+        "Detail": "Star not found in the profile."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u00271st Chendakula, 2nd\u0027 differs from the bride\u0027s (Chaturbila)."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Fail",
+        "Detail": "15,00,000 per annum is below the minimum of 20,00,000."
+      }
+    ],
+    "Location": {
+      "Text": "NA",
+      "District": "NA",
+      "DistanceKm": null,
+      "Priority": "Unknown"
+    },
+    "NeedsReview": false,
+    "Remarks": [
+      "15,00,000 per annum is below the minimum of 20,00,000.",
+      "Gender not found in the profile; treated as Male. Check the original if unsure."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:15.5440569+05:30"
+  },
+  "Category": "NonMatching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:15.5442542+05:30",
+      "Action": "Processed and placed in Non-Matching"
+    }
+  ],
+  "FullName": "NA",
+  "Gender": "NA",
+  "FathersName": "CH. Nagabhushan",
+  "MothersName": "NA",
+  "DateOfBirth": "07.12.1992",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "Nirmal",
+  "Star": "NA",
+  "Raasi": "NA",
+  "Gothram": "1st Chendakula, 2nd",
+  "MaternalGothram": "NA",
+  "Salary": "15 lac",
+  "SalaryDetails": {
+    "Raw": "15 lac",
+    "Currency": "INR",
+    "MinAmount": 1500000,
+    "MaxAmount": null,
+    "Period": "Annual",
+    "Assumption": null
+  },
+  "Qualification": "NA",
+  "Occupation": "HOUSE WIFE; \u2018 No.of Brothers Married:00",
+  "JobDetails": "Wipro",
+  "Address": "NA",
+  "ContactDetails": "9441629955; 7013170014",
+  "ContactNumbers": [
+    "9441629955",
+    "7013170014"
+  ],
+  "OtherDetails": {
+    "Height": "5.7"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-13 at 9.49.02 AM.jpeg"
+}

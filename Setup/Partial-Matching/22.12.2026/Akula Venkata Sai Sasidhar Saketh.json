@@ -1,0 +1,106 @@
+{
+  "ProfileId": "0cf1a654-eba3-414a-98a3-aefe029d717b",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "Akula Venkata Sai Sasidhar Saketh_Biodata (1).pdf",
+  "OriginalFileName": "Akula Venkata Sai Sasidhar Saketh_Biodata (1).pdf",
+  "ExtractionMethod": "PDF text",
+  "SourceFileHash": "CFAD2127F5E5E5BE5AF6ED962D9F2992D5F4162634355177A70A00540555197A",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:21.5396496+05:30",
+  "Match": {
+    "Category": "PartialMatching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Pass",
+        "Detail": "Groom born 19-02-1993, 412 day(s) older than the bride (07-04-1994); at least 1 day(s) are needed."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Fail",
+        "Detail": "Uttarashada is not in the bride\u0027s matching stars."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Unknown",
+        "Detail": "Gothram / Swagothram not found in the profile."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Unknown",
+        "Detail": "Salary not found in the profile."
+      }
+    ],
+    "Location": {
+      "Text": "D. No: 1-34-204/5A/1, Tufan Nagar 7th lane, Maruthi nagar, temple road, Guntur - 522006",
+      "District": "Guntur",
+      "DistanceKm": 312,
+      "Priority": "Near"
+    },
+    "NeedsReview": true,
+    "Remarks": [
+      "Could not evaluate: Gothram, Salary. Please review the profile manually.",
+      "Gender not found in the profile; treated as Male. Check the original if unsure.",
+      "Near the bride\u0027s location (Guntur, about 312 km)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:21.5397385+05:30"
+  },
+  "Category": "PartialMatching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:21.5464583+05:30",
+      "Action": "Processed and placed in Partial-Matching"
+    }
+  ],
+  "FullName": "Akula Venkata Sai Sasidhar Saketh",
+  "Gender": "NA",
+  "FathersName": "Akula Venkata Sri Ramana",
+  "MothersName": "Akula Bharathi",
+  "DateOfBirth": "19-02-1993",
+  "TimeOfBirth": "5:21 AM",
+  "PlaceOfBirth": "Guntur",
+  "Star": "Uttarashada",
+  "Raasi": "Makara Rasi (Capricorn)",
+  "Gothram": "NA",
+  "MaternalGothram": "Nabilla",
+  "Salary": "NA",
+  "SalaryDetails": {
+    "Raw": "NA",
+    "Currency": "NA",
+    "MinAmount": null,
+    "MaxAmount": null,
+    "Period": "NA",
+    "Assumption": null
+  },
+  "Qualification": "MTech (Thermal Engineering), MBA",
+  "Occupation": "CO Founder \u0026 Director of Fibronix Global Solutions Hyderabad",
+  "JobDetails": "NA",
+  "Address": "D. No: 1-34-204/5A/1, Tufan Nagar 7th lane, Maruthi nagar, temple road, Guntur - 522006",
+  "ContactDetails": "9346114811, 9347729493",
+  "ContactNumbers": [
+    "9346114811",
+    "9347729493"
+  ],
+  "OtherDetails": {
+    "Height": "5 feet 10 inches",
+    "Complexion": "Fair",
+    "Father\u0027s Occupation": "Consultant Geologist",
+    "Mother\u0027s Occupation": "Home maker",
+    "Religion": "/Caste : HINDU/VYSAS",
+    "Gouthram": "Self: Padigasila",
+    "Sister Name (Younger)": "Akula Medha Sri Mrunalini",
+    "Sister\u0027s Education (Younger)": "MTech (Structures) , MBA",
+    "Whats app Number": "9494152300,8985430760"
+  },
+  "SourceFile": "Akula Venkata Sai Sasidhar Saketh_Biodata (1).pdf"
+}

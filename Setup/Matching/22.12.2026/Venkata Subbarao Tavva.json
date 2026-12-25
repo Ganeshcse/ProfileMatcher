@@ -1,0 +1,99 @@
+{
+  "ProfileId": "7f62fc08-c63b-4f78-9524-fba17830a805",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-19 at 2.02.19 PM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-19 at 2.02.19 PM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "BD2C9922199A885C5848C165DDDA304A89FCDA4594CE3109F48A149838441158",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:04.716809+05:30",
+  "Match": {
+    "Category": "Matching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Pass",
+        "Detail": "Groom born 17-09-1990, 1,298 day(s) older than the bride (07-04-1994); at least 1 day(s) are needed."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Pass",
+        "Detail": "Profile is Male."
+      },
+      {
+        "Name": "Star",
+        "Status": "Pass",
+        "Detail": "Makha is in the bride\u0027s matching stars."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u0027Inakula\u0027 differs from the bride\u0027s (Chaturbila)."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Pass",
+        "Detail": "35,00,000 - 40,00,000 (lower end used) per annum meets the minimum of 20,00,000."
+      }
+    ],
+    "Location": {
+      "Text": "Valaparla (Near by Chilakaluripeta), Bapatla -dist, Andhra, Pradesh",
+      "District": "Bapatla",
+      "DistanceKm": 335,
+      "Priority": "Near"
+    },
+    "NeedsReview": false,
+    "Remarks": [
+      "Near the bride\u0027s location (Bapatla, about 335 km)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:04.7169371+05:30"
+  },
+  "Category": "Matching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:04.7178937+05:30",
+      "Action": "Processed and placed in Matching"
+    }
+  ],
+  "FullName": "Venkata Subbarao Tavva",
+  "Gender": "Male",
+  "FathersName": "Peraiah Tavva",
+  "MothersName": "Ramadevi",
+  "DateOfBirth": "17-09-1990",
+  "TimeOfBirth": "1:30 AM",
+  "PlaceOfBirth": "Valaparla",
+  "Star": "Magha",
+  "Raasi": "Simha (Leo)",
+  "Gothram": "Inakula",
+  "MaternalGothram": "Punagasila",
+  "Salary": "35 - 40 Lpa",
+  "SalaryDetails": {
+    "Raw": "35 - 40 Lpa",
+    "Currency": "INR",
+    "MinAmount": 3500000,
+    "MaxAmount": 4000000,
+    "Period": "Annual",
+    "Assumption": null
+  },
+  "Qualification": "M.C.A",
+  "Occupation": "Data Engineer at EPAM - Hyderabad",
+  "JobDetails": "NA",
+  "Address": "Valaparla (Near by Chilakaluripeta), Bapatla -dist, Andhra, Pradesh",
+  "ContactDetails": "8297603153",
+  "ContactNumbers": [
+    "8297603153"
+  ],
+  "OtherDetails": {
+    "Height": "5 feet 8 inches (173 cm)",
+    "Father\u0027s Occupation": "Business Man",
+    "Siblings": "One younger brother (Software Engineer)- UnMarried; One younger sister (Software Engineer) - Married",
+    "Caste": "Arya Vysya",
+    "Landline": "T9857045"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-19 at 2.02.19 PM.jpeg"
+}

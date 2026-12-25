@@ -1,0 +1,99 @@
+{
+  "ProfileId": "578d2fd7-26dc-460f-90b3-1a7bf3bc1100",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "IMG-20241115-WA0605.jpg",
+  "OriginalFileName": "IMG-20241115-WA0605.jpg",
+  "ExtractionMethod": "OCR of the text area, zoomed",
+  "SourceFileHash": "1A39485CBDDF3F124BB8B468FAF01B22300C41ED87E575D28D441672117A742C",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:23:58.9334488+05:30",
+  "Match": {
+    "Category": "PartialMatching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Unknown",
+        "Detail": "Date of birth not found in the profile."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Pass",
+        "Detail": "Purvashada is in the bride\u0027s matching stars."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Unknown",
+        "Detail": "Gothram / Swagothram not found in the profile."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Skipped",
+        "Detail": "Salary is in USD (\u0027$150K\u0027); not compared."
+      }
+    ],
+    "Location": {
+      "Text": "2-15-96,0LC Towers, Moghalraipuram, Vijayawada, Ei Papi setty Ramesh HYD, 93924 6392 9, provides free Arya job, \u201C| \u2018Vysya matrimony services, sen 20 aioe sis, 4 Andhra Pradesh \u0026 J, EES",
+      "District": "NTR",
+      "DistanceKm": 282,
+      "Priority": "Near"
+    },
+    "NeedsReview": true,
+    "Remarks": [
+      "Could not evaluate: Date of birth, Gothram. Please review the profile manually.",
+      "Gender not found in the profile; treated as Male. Check the original if unsure.",
+      "Near the bride\u0027s location (NTR, about 282 km)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:23:58.9638734+05:30"
+  },
+  "Category": "PartialMatching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:23:58.9688116+05:30",
+      "Action": "Processed and placed in Partial-Matching"
+    }
+  ],
+  "FullName": "Gunturu Supt",
+  "Gender": "NA",
+  "FathersName": "Sridhar, 8. 5",
+  "MothersName": "Madhw Latha. M.Sc",
+  "DateOfBirth": "NA",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "NA",
+  "Star": "Poorvashada",
+  "Raasi": "NA",
+  "Gothram": "NA",
+  "MaternalGothram": "Rentasila",
+  "Salary": "$150K",
+  "SalaryDetails": {
+    "Raw": "$150K",
+    "Currency": "USD",
+    "MinAmount": 150000,
+    "MaxAmount": null,
+    "Period": "Annual",
+    "Assumption": null
+  },
+  "Qualification": "B.Tech",
+  "Occupation": "NA",
+  "JobDetails": "NA",
+  "Address": "2-15-96,0LC Towers, Moghalraipuram, Vijayawada, Ei Papi setty Ramesh HYD, 93924 6392 9, provides free Arya job, \u201C| \u2018Vysya matrimony services, sen 20 aioe sis, 4 Andhra Pradesh \u0026 J, EES",
+  "ContactDetails": "9440045 14594924864 16",
+  "ContactNumbers": [
+    "NA"
+  ],
+  "OtherDetails": {
+    "Father\u0027s Occupation": "in All india Radio, Vgayawada",
+    "Siding": "Nil",
+    "MaternalGothram (2)": "Grand Father Late Lakkensetti Naga Brahmananda Rao,Nuzrveed"
+  },
+  "SourceFile": "IMG-20241115-WA0605.jpg"
+}

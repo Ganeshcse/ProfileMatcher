@@ -1,0 +1,100 @@
+{
+  "ProfileId": "793edbdc-ac70-43ad-a432-a17473576ff7",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-13 at 8.08.00 AM (1).jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-13 at 8.08.00 AM (1).jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "DE6260CF9864263B6DD54DE2D1D86F2329BA17FE667D37B38B72F1D768363DDC",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:10.5877285+05:30",
+  "Match": {
+    "Category": "Incompatible",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Fail",
+        "Detail": "Groom born 11-09-1997, 1,253 day(s) younger than the bride (07-04-1994); the groom must be at least 1 day(s) older (born on or before 06-04-1994)."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Pass",
+        "Detail": "Purvashada is in the bride\u0027s matching stars."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Unknown",
+        "Detail": "Gothram / Swagothram not found in the profile."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Fail",
+        "Detail": "15,00,000 - 20,00,000 (lower end used) per annum is below the minimum of 20,00,000."
+      }
+    ],
+    "Location": {
+      "Text": "FLAT NO.402, VIJAYA SATYA RESIDENCY, a. J. 4, ANAKAPALLI",
+      "District": "Anakapalli",
+      "DistanceKm": 0,
+      "Priority": "Near"
+    },
+    "NeedsReview": false,
+    "Remarks": [
+      "Groom born 11-09-1997, 1,253 day(s) younger than the bride (07-04-1994); the groom must be at least 1 day(s) older (born on or before 06-04-1994).",
+      "Gender not found in the profile; treated as Male. Check the original if unsure.",
+      "Near the bride\u0027s location (Anakapalli, about 0 km)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:10.5878709+05:30"
+  },
+  "Category": "Incompatible",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:10.5884736+05:30",
+      "Action": "Processed and placed in Incompatible"
+    }
+  ],
+  "FullName": "OF THE GROOM : KADIMISETTY SAI BHANU TEJA",
+  "Gender": "NA",
+  "FathersName": "NAGESH, AGM \u2014 Mis. MEIL, HYDERABAD.",
+  "MothersName": "MADHURI, HOME MAKER",
+  "DateOfBirth": "11-09-1997",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "NA",
+  "Star": "PURVASHADA, 1\u201D STEP",
+  "Raasi": "NA",
+  "Gothram": "NA",
+  "MaternalGothram": "NA",
+  "Salary": "15 TO 20 LPA",
+  "SalaryDetails": {
+    "Raw": "15 TO 20 LPA",
+    "Currency": "INR",
+    "MinAmount": 1500000,
+    "MaxAmount": 2000000,
+    "Period": "Annual",
+    "Assumption": null
+  },
+  "Qualification": "BFA- FILM \u0026 MEDIA \u002BPHOTOGRAPHY",
+  "Occupation": "ACTOR, CONTENT CREATOR \u0026 PRODUCER; k COMMERCIAL \u0026 ADVERTISING PHOTOGRAPHER; CINEMATOGRAPHER / DOP",
+  "JobDetails": "NA",
+  "Address": "FLAT NO.402, VIJAYA SATYA RESIDENCY, a. J. 4, ANAKAPALLI",
+  "ContactDetails": "9848158011 (FATHER) 9290757942 (MOTHER)",
+  "ContactNumbers": [
+    "9848158011",
+    "9290757942"
+  ],
+  "OtherDetails": {
+    "Height": "5.2\u0022",
+    "Complexion": "FAIR",
+    "arta SWAGOTHRAM": "SRIDHARSA"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-13 at 8.08.00 AM (1).jpeg"
+}

@@ -1,0 +1,98 @@
+{
+  "ProfileId": "d285fbce-8b87-4f00-a5c4-e7acd0631715",
+  "Expectations": "NA",
+  "References": "Kumar - 9848111910(Brother, Nanaji Silks); Satish - 9985912175(Brother in law); Deepthi - 9100897133(Sister)",
+  "StoredFileName": "WhatsApp Image 2026-12-01 at 10.59.26 AM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-01 at 10.59.26 AM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "5725D621E05FB21D4F4539990F934377646A90BE83104B6EDACE103FCA14ABE0",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:03.9203818+05:30",
+  "Match": {
+    "Category": "Matching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Pass",
+        "Detail": "Groom born 17-07-1992, 629 day(s) older than the bride (07-04-1994); at least 1 day(s) are needed."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Pass",
+        "Detail": "Dhanishta is in the bride\u0027s matching stars."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u0027Parasila\u0027 differs from the bride\u0027s (Chaturbila)."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Pass",
+        "Detail": "42,00,000 - 50,00,000 (lower end used) per annum meets the minimum of 20,00,000."
+      }
+    ],
+    "Location": {
+      "Text": "Greater Infra , Lavendar Block, A, Ameenpur plots, Miyapur, Hyderabad - 500049",
+      "District": "Hyderabad",
+      "DistanceKm": 480,
+      "Priority": "Far"
+    },
+    "NeedsReview": false,
+    "Remarks": [
+      "Gender not found in the profile; treated as Male. Check the original if unsure."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:03.9205337+05:30"
+  },
+  "Category": "Matching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:03.9226607+05:30",
+      "Action": "Processed and placed in Matching"
+    }
+  ],
+  "FullName": "Balabhadruni Aakash",
+  "Gender": "NA",
+  "FathersName": "B.Gopala Krishna",
+  "MothersName": "B.Parvathi",
+  "DateOfBirth": "17-07-1992",
+  "TimeOfBirth": "03:16AM",
+  "PlaceOfBirth": "Srikakulam",
+  "Star": "Dhanishta 1st Step /",
+  "Raasi": "Makara",
+  "Gothram": "Parasila",
+  "MaternalGothram": "Sirisola",
+  "Salary": "42-50 Lakhs/Annum",
+  "SalaryDetails": {
+    "Raw": "42-50 Lakhs/Annum",
+    "Currency": "INR",
+    "MinAmount": 4200000,
+    "MaxAmount": 5000000,
+    "Period": "Annual",
+    "Assumption": null
+  },
+  "Qualification": "B-Tech (CSE)",
+  "Occupation": "Software Engineer in Ernst \u0026 Young (EY GDS),Hyd",
+  "JobDetails": "NA",
+  "Address": "Greater Infra , Lavendar Block, A, Ameenpur plots, Miyapur, Hyderabad - 500049",
+  "ContactDetails": "Father - 9182197385",
+  "ContactNumbers": [
+    "9182197385"
+  ],
+  "OtherDetails": {
+    "Height": "5\u002710",
+    "Complexion": "Fair",
+    "Siblings": "Sisters - 2 (Married) ES",
+    "Property": "Own 3bhk House in Hyderabad"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-01 at 10.59.26 AM.jpeg"
+}

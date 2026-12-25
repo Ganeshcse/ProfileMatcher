@@ -1,0 +1,67 @@
+{
+  "ProfileId": "35621419-46ed-4c42-b694-fb502f1f8676",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "IMG-20240905-WA0628.jpg",
+  "OriginalFileName": "IMG-20240905-WA0628.jpg",
+  "ExtractionMethod": "Photo only (no bio-data found in the picture)",
+  "SourceFileHash": "CF2112012150DF82B8E98E6C336337EADD1BC585D9784F1FB980EEE32107B296",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:22:42.9922664+05:30",
+  "Match": {
+    "Category": "Matching",
+    "Criteria": [],
+    "Location": {
+      "Text": "NA",
+      "District": "NA",
+      "DistanceKm": null,
+      "Priority": "Unknown"
+    },
+    "NeedsReview": false,
+    "Remarks": [
+      "Only a photo was found: no field labels and only 1 readable word(s) in the picture."
+    ],
+    "EvaluatedOn": "2026-12-22T00:22:42.9922665+05:30"
+  },
+  "Category": "Photos",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:22:42.9923805+05:30",
+      "Action": "Processed and placed in Photos"
+    }
+  ],
+  "FullName": "NA",
+  "Gender": "NA",
+  "FathersName": "NA",
+  "MothersName": "NA",
+  "DateOfBirth": "NA",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "NA",
+  "Star": "NA",
+  "Raasi": "NA",
+  "Gothram": "NA",
+  "MaternalGothram": "NA",
+  "Salary": "NA",
+  "SalaryDetails": {
+    "Raw": "NA",
+    "Currency": "NA",
+    "MinAmount": null,
+    "MaxAmount": null,
+    "Period": "NA",
+    "Assumption": null
+  },
+  "Qualification": "NA",
+  "Occupation": "NA",
+  "JobDetails": "NA",
+  "Address": "NA",
+  "ContactDetails": "NA",
+  "ContactNumbers": [
+    "NA"
+  ],
+  "OtherDetails": {},
+  "SourceFile": "IMG-20240905-WA0628.jpg"
+}

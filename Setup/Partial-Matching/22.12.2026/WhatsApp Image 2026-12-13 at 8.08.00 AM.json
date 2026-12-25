@@ -1,0 +1,103 @@
+{
+  "ProfileId": "70ca7d29-1344-4c7b-b655-21a0dd5d5ca5",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-13 at 8.08.00 AM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-13 at 8.08.00 AM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "2935D79798B09930ADF34AB00D8569DD1C0C01BDF6F9D9887A293AE0D21EE1B9",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:13.4384427+05:30",
+  "Match": {
+    "Category": "PartialMatching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Unknown",
+        "Detail": "Date of birth not found in the profile."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Pass",
+        "Detail": "Profile is Male."
+      },
+      {
+        "Name": "Star",
+        "Status": "Unknown",
+        "Detail": "Star \u0027\u0026 Padam Swathi 3rd step\u0027 was not recognised as a nakshatra (possible OCR error)."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u0027Desetla\u0027 differs from the bride\u0027s (Chaturbila)."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Unknown",
+        "Detail": "Salary not found in the profile."
+      }
+    ],
+    "Location": {
+      "Text": "21-1/4-101,Buddi Street,RM Peta, Near Raja Rao Meda, Vizianagaram-535002",
+      "District": "Vizianagaram",
+      "DistanceKm": 64,
+      "Priority": "Near"
+    },
+    "NeedsReview": true,
+    "Remarks": [
+      "Could not evaluate: Date of birth, Star, Salary. Please review the profile manually.",
+      "Near the bride\u0027s location (Vizianagaram, about 64 km)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:13.4385255+05:30"
+  },
+  "Category": "PartialMatching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:13.4408473+05:30",
+      "Action": "Processed and placed in Partial-Matching"
+    }
+  ],
+  "FullName": "NA",
+  "Gender": "Male",
+  "FathersName": "A.Narasinga Rao",
+  "MothersName": "NA",
+  "DateOfBirth": "NA",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "NA",
+  "Star": "\u0026 Padam Swathi 3rd step",
+  "Raasi": "NA",
+  "Gothram": "Desetla",
+  "MaternalGothram": "Gotram",
+  "Salary": "NA",
+  "SalaryDetails": {
+    "Raw": "NA",
+    "Currency": "NA",
+    "MinAmount": null,
+    "MaxAmount": null,
+    "Period": "NA",
+    "Assumption": null
+  },
+  "Qualification": "NA",
+  "Occupation": "\u2018Employee",
+  "JobDetails": "NA",
+  "Address": "21-1/4-101,Buddi Street,RM Peta, Near Raja Rao Meda, Vizianagaram-535002",
+  "ContactDetails": "9247256976",
+  "ContactNumbers": [
+    "9247256976"
+  ],
+  "OtherDetails": {
+    "Height": "S10\u0022",
+    "Complexion": "Medium",
+    "Father\u0027s Occupation": "Business",
+    "Mother\u0027s Occupation": "House Wife",
+    "Siblings": "Divya (Married)",
+    "Caste": "Arya Vysyu",
+    "Religion": "Hindu",
+    "Nits": "\u2018Alavilli Pradcep Kumar"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-13 at 8.08.00 AM.jpeg"
+}

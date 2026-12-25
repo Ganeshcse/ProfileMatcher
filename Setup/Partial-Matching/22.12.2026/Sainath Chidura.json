@@ -1,0 +1,97 @@
+{
+  "ProfileId": "e7ffcf69-09ea-4e4e-9a59-ba63a64c11a5",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "IMG-20240701-WA0281.jpg",
+  "OriginalFileName": "IMG-20240701-WA0281.jpg",
+  "ExtractionMethod": "OCR of the text area, zoomed",
+  "SourceFileHash": "0CC12EFE9EC7DA874FC1E7CA7A7BADCDB72545E7525BB4F9B83D4DBCF9044C1D",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:22:07.1109123+05:30",
+  "Match": {
+    "Category": "PartialMatching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Pass",
+        "Detail": "Groom born 05-04-1991, 1,098 day(s) older than the bride (07-04-1994); at least 1 day(s) are needed."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Unknown",
+        "Detail": "Star not found in the profile."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u00271. Mandakula\u0027 differs from the bride\u0027s (Chaturbila)."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Unknown",
+        "Detail": "Salary not found in the profile."
+      }
+    ],
+    "Location": {
+      "Text": "NA",
+      "District": "NA",
+      "DistanceKm": null,
+      "Priority": "Unknown"
+    },
+    "NeedsReview": true,
+    "Remarks": [
+      "Could not evaluate: Star, Salary. Please review the profile manually.",
+      "Gender not found in the profile; treated as Male. Check the original if unsure."
+    ],
+    "EvaluatedOn": "2026-12-22T00:22:07.1119904+05:30"
+  },
+  "Category": "PartialMatching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:22:07.1167092+05:30",
+      "Action": "Processed and placed in Partial-Matching"
+    }
+  ],
+  "FullName": "Sainath Chidura",
+  "Gender": "NA",
+  "FathersName": "NA",
+  "MothersName": "NA",
+  "DateOfBirth": "05-04-1991",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "NA",
+  "Star": "NA",
+  "Raasi": "NA",
+  "Gothram": "1. Mandakula",
+  "MaternalGothram": "NA",
+  "Salary": "NA",
+  "SalaryDetails": {
+    "Raw": "NA",
+    "Currency": "NA",
+    "MinAmount": null,
+    "MaxAmount": null,
+    "Period": "NA",
+    "Assumption": null
+  },
+  "Qualification": "BSc.",
+  "Occupation": "Business \u2014 Supr; Details; Business; Home maker",
+  "JobDetails": "NA",
+  "Address": "NA",
+  "ContactDetails": "NA",
+  "ContactNumbers": [
+    "NA"
+  ],
+  "OtherDetails": {
+    "Height": "5.4",
+    "Complexion": "Fair"
+  },
+  "SourceFile": "IMG-20240701-WA0281.jpg"
+}

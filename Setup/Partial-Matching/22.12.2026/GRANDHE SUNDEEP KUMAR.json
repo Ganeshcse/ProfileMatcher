@@ -1,0 +1,105 @@
+{
+  "ProfileId": "46f07737-fe34-47a9-817b-7643b75d179d",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-19 at 1.59.45 PM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-19 at 1.59.45 PM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "8ECDAB2ECA7D22C543248FA82039E798B6BD9F4183231BF2136E0A2157AE78D5",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:20.6755998+05:30",
+  "Match": {
+    "Category": "PartialMatching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Pass",
+        "Detail": "Groom born 08-05-1989, 1,795 day(s) older than the bride (07-04-1994); at least 1 day(s) are needed."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Unknown",
+        "Detail": "Star not found in the profile."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u0027Murukula\u0027 differs from the bride\u0027s (Chaturbila)."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Pass",
+        "Detail": "40,00,000 per annum meets the minimum of 20,00,000."
+      }
+    ],
+    "Location": {
+      "Text": "NA",
+      "District": "NA",
+      "DistanceKm": null,
+      "Priority": "Unknown"
+    },
+    "NeedsReview": true,
+    "Remarks": [
+      "Could not evaluate: Star. Please review the profile manually.",
+      "Gender not found in the profile; treated as Male. Check the original if unsure."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:20.6757163+05:30"
+  },
+  "Category": "PartialMatching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:20.675929+05:30",
+      "Action": "Processed and placed in Partial-Matching"
+    }
+  ],
+  "FullName": "GRANDHE SUNDEEP KUMAR",
+  "Gender": "NA",
+  "FathersName": "NA",
+  "MothersName": "NA",
+  "DateOfBirth": "08-05-1989",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "Ongole",
+  "Star": "NA",
+  "Raasi": "Vrushabha Raasi",
+  "Gothram": "Murukula",
+  "MaternalGothram": "Powsthakula",
+  "Salary": "40 Lakhs",
+  "SalaryDetails": {
+    "Raw": "40 Lakhs",
+    "Currency": "INR",
+    "MinAmount": 4000000,
+    "MaxAmount": null,
+    "Period": "Annual",
+    "Assumption": null
+  },
+  "Qualification": "8. TECH (CSE)",
+  "Occupation": "NA",
+  "JobDetails": "Working in Lloyds Tech center, Hyderabad",
+  "Address": "NA",
+  "ContactDetails": "NA",
+  "ContactNumbers": [
+    "9246460063"
+  ],
+  "OtherDetails": {
+    "Height": "25\u00B010\u0022",
+    "Complexion": "Very Fair",
+    "Landline": "18407813",
+    "Birth Star": "Mrugasira 1st Padam",
+    "Father": "G. Radha Krishna Moorthy, Business",
+    "Mother": "G. Venkata Sujatha, House Wife",
+    "Sister": "P. Supraja (Elder, Married)",
+    "Brother in Law": "P. Venkata Pradeep Kumar (Sr. Software Engineer)",
+    "G. RadhaKrishna Moorthy (Cell": "9246460063)",
+    "Dno": "8-1-29/1, JemmiChettu Street, Lawyerpet, Ongole \u2014 523002"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-19 at 1.59.45 PM.jpeg"
+}

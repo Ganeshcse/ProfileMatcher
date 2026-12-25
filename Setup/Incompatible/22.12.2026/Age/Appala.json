@@ -1,0 +1,106 @@
+{
+  "ProfileId": "1e984410-cdbb-4c67-b7ad-b5c185712548",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-19 at 5.00.52 PM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-19 at 5.00.52 PM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "E4C5DB3C9DE12303E88F03F032579F099F294293E268E42F82E559691C16201D",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:09.509537+05:30",
+  "Match": {
+    "Category": "Incompatible",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Fail",
+        "Detail": "Groom born 24-12-1999, 2,087 day(s) younger than the bride (07-04-1994); the groom must be at least 1 day(s) older (born on or before 06-04-1994)."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Unknown",
+        "Detail": "Star not found in the profile."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u0027Midhunakula\u0027 differs from the bride\u0027s (Chaturbila)."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Unknown",
+        "Detail": "Salary not found in the profile."
+      }
+    ],
+    "Location": {
+      "Text": "Challapalli, Krishna 28, District",
+      "District": "Krishna",
+      "DistanceKm": 261,
+      "Priority": "Near"
+    },
+    "NeedsReview": false,
+    "Remarks": [
+      "Groom born 24-12-1999, 2,087 day(s) younger than the bride (07-04-1994); the groom must be at least 1 day(s) older (born on or before 06-04-1994).",
+      "Gender not found in the profile; treated as Male. Check the original if unsure.",
+      "Near the bride\u0027s location (Krishna, about 261 km)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:09.5096036+05:30"
+  },
+  "Category": "Incompatible",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:09.5119122+05:30",
+      "Action": "Processed and placed in Incompatible"
+    }
+  ],
+  "FullName": "Appala",
+  "Gender": "NA",
+  "FathersName": "Appala Venkateswara Rao",
+  "MothersName": "Appala Suneetha 3",
+  "DateOfBirth": "24-12-1999",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "NA",
+  "Star": "NA",
+  "Raasi": "Midhuna Rasi",
+  "Gothram": "Midhunakula",
+  "MaternalGothram": "Chinni Setla",
+  "Salary": "NA",
+  "SalaryDetails": {
+    "Raw": "NA",
+    "Currency": "NA",
+    "MinAmount": null,
+    "MaxAmount": null,
+    "Period": "NA",
+    "Assumption": null
+  },
+  "Qualification": "B.A",
+  "Occupation": "NA",
+  "JobDetails": "NA",
+  "Address": "Challapalli, Krishna 28, District",
+  "ContactDetails": "9290533433,924855; )",
+  "ContactNumbers": [
+    "9290533433"
+  ],
+  "OtherDetails": {
+    "Height": "5.3\u002B",
+    "Complexion": "Fair Ker 24",
+    "Father\u0027s Occupation": "Business(Furniture",
+    "Mother\u0027s Occupation": "House Wife",
+    "Caste": "Arya Vysya",
+    "Blood Group": "O\u002Bve",
+    "Birth Star": "Punarvasu-3rd",
+    "Brother": "One(Younger) (",
+    "Sister": "One(Younger) (1",
+    "NAC": "NAS:"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-19 at 5.00.52 PM.jpeg"
+}

@@ -1,0 +1,9 @@
+1. Open Command Prompt (or PowerShell). Press the Windows key, type cmd, and press Enter.
+2. Run:
+winget install UB-Mannheim.TesseractOCR
+3. If it asks you to accept the source agreements, type Y and press Enter.
+
+- Admin rights: Tesseract installs into C:\Program Files, so Windows may show a permission prompt (UAC). Click Yes. If it fails with an access error, open the command window with Run as administrator and run the command again.
+- Telugu language: winget installs Tesseract with English only, as far as I know. I haven't confirmed whether it offers a language choice. After the install, add Telugu by downloading tel.traineddata and copying it into C:\Program Files\Tesseract-OCR\tessdata. You can copy it from this machine: C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata. If you use the UB-Mannheim installer from their website instead, you can tick Telugu during setup.
+- Checking the install: run "C:\Program Files\Tesseract-OCR\tesseract.exe" --list-langs. The list should include eng and tel.
+- If winget isn't recognised: this is common on locked-down company machines. Then use the installer from the UB-Mannheim download page, or copy the whole C:\Program Files\Tesseract-OCR folder from this machine to the same place on the new one. That keeps appsettings.json unchanged.

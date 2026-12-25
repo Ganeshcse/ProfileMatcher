@@ -1,0 +1,101 @@
+{
+  "ProfileId": "8f5ab3a3-5f58-4ca9-bc45-2343c8863508",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-19 at 8.23.09 PM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-19 at 8.23.09 PM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "CBBAC4E2FFA7EA57E22E5337A4C77FC3907C164EDF9703401F356D63EF03357E",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:11.3471642+05:30",
+  "Match": {
+    "Category": "Incompatible",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Fail",
+        "Detail": "Groom born 20-11-1997, 1,323 day(s) younger than the bride (07-04-1994); the groom must be at least 1 day(s) older (born on or before 06-04-1994)."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Fail",
+        "Detail": "Pushyami is not in the bride\u0027s matching stars."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u0027Nabilla\u0027 differs from the bride\u0027s (Chaturbila). Maternal gothram is the same as the bride\u0027s, which is allowed."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Pass",
+        "Detail": "35,00,000 per annum meets the minimum of 20,00,000."
+      }
+    ],
+    "Location": {
+      "Text": "Address : VRNK Residency, Koppolu Road, Ongole",
+      "District": "Prakasam",
+      "DistanceKm": 398,
+      "Priority": "Near"
+    },
+    "NeedsReview": false,
+    "Remarks": [
+      "Groom born 20-11-1997, 1,323 day(s) younger than the bride (07-04-1994); the groom must be at least 1 day(s) older (born on or before 06-04-1994).",
+      "Gender not found in the profile; treated as Male. Check the original if unsure.",
+      "Near the bride\u0027s location (Prakasam, about 398 km)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:11.3535911+05:30"
+  },
+  "Category": "Incompatible",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:11.3543049+05:30",
+      "Action": "Processed and placed in Incompatible"
+    }
+  ],
+  "FullName": "Rayavarapu Hari Krishna",
+  "Gender": "NA",
+  "FathersName": "Rayavarapu Mallikarjuna Rao",
+  "MothersName": "Maha Lakshmi",
+  "DateOfBirth": "20-11-1997",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "Ongole",
+  "Star": "(Nakshatram) : Pushyami (2nd Padham)",
+  "Raasi": "Sign (Rasi) : Cancer (Karkataka)",
+  "Gothram": "Nabilla",
+  "MaternalGothram": "Midhunakula",
+  "Salary": "35 LPA",
+  "SalaryDetails": {
+    "Raw": "35 LPA",
+    "Currency": "INR",
+    "MinAmount": 3500000,
+    "MaxAmount": null,
+    "Period": "Annual",
+    "Assumption": null
+  },
+  "Qualification": "\u0026 CAREER DETAILS",
+  "Occupation": "NA",
+  "JobDetails": "Inspire Brands",
+  "Address": "Address : VRNK Residency, Koppolu Road, Ongole",
+  "ContactDetails": "9642042750; Rayavarapu Hari Krishna - Marriage Biodata Page 1 of 1",
+  "ContactNumbers": [
+    "9642042750"
+  ],
+  "OtherDetails": {
+    "Height": "5\u00276\u0022",
+    "Complexion": "Fair",
+    "Siblings": "Two Sisters (One Married)",
+    "Caste": "Arya Vysya",
+    "Qualification (2)": "B.Tech"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-19 at 8.23.09 PM.jpeg"
+}

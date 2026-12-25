@@ -1,0 +1,38 @@
+{
+  "matchingCriteria": {
+    "dateOfBirth": {
+      "minimumDaysOlderThanBride": 1,
+      "comment": "1st criterion. The groom must be at least this many days older than the bride, i.e. born before her (1 = born on or before the day before her date of birth). If not, the profile is moved to Incompatible (Age). A profile whose date of birth cannot be read goes to Partial-Matching (Review). Remove the value (null) to switch this check off."
+    },
+    "gender": {
+      "groomMustBe": "Male",
+      "comment": "A Female profile is always moved to Incompatible (Gender). Set groomMustBe to \"\" to switch this check off."
+    },
+    "groomStar": {
+      "mustBeInBrideMatchingStars": true
+    },
+    "gothram": {
+      "groomGothramMustDifferFromBride": true,
+      "groomSwagothramMustDifferFromBride": true,
+      "groomMaternalGothramMayMatchBrideMaternalGothram": true,
+      "maternalGothramMatchResult": "Matching"
+    },
+    "salary": {
+      "currency": "INR",
+      "minimumAnnualSalary": 2000000,
+      "minimumMonthlySalary": 120000,
+      "comparisonRule": "The groom's salary must meet either the minimum annual or monthly amount.",
+      "skipComparisonForCurrencies": [
+        "USD",
+        "AED"
+      ]
+    }
+  },
+  "locationPreference": {
+    "priority": "Higher priority for profiles near the bride's location",
+    "nearbyDefinition": {
+      "districts": "Bordering districts",
+      "maximumDistanceKm": 400
+    }
+  }
+}

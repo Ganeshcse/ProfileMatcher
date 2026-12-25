@@ -1,0 +1,98 @@
+{
+  "ProfileId": "9f79e117-e3fc-4ba4-8b48-f286e50e0e97",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-13 at 9.01.29 PM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-13 at 9.01.29 PM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "F1D72FF9A1EBA54FE4E67CA2EA048AB55370D601FD422B23D29FBD1FFB9C6C70",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:06.4871624+05:30",
+  "Match": {
+    "Category": "Matching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Pass",
+        "Detail": "Groom born 27-11-1992, 496 day(s) older than the bride (07-04-1994); at least 1 day(s) are needed."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Pass",
+        "Detail": "Purvashada is in the bride\u0027s matching stars."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u0027Srilakula\u0027 differs from the bride\u0027s (Chaturbila)."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Pass",
+        "Detail": "34,00,000 per annum meets the minimum of 20,00,000."
+      }
+    ],
+    "Location": {
+      "Text": "NA",
+      "District": "NA",
+      "DistanceKm": null,
+      "Priority": "Unknown"
+    },
+    "NeedsReview": false,
+    "Remarks": [
+      "Gender not found in the profile; treated as Male. Check the original if unsure."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:06.4873068+05:30"
+  },
+  "Category": "Matching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:06.4875785+05:30",
+      "Action": "Processed and placed in Matching"
+    }
+  ],
+  "FullName": "NA",
+  "Gender": "NA",
+  "FathersName": "NA",
+  "MothersName": "NA",
+  "DateOfBirth": "27-11-1992",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "NA",
+  "Star": "Poorvashada (3rd Padam)",
+  "Raasi": "Dhanasu Rasi",
+  "Gothram": "Srilakula",
+  "MaternalGothram": "NA",
+  "Salary": "Rs. 34 Lakhs per annum",
+  "SalaryDetails": {
+    "Raw": "Rs. 34 Lakhs per annum",
+    "Currency": "INR",
+    "MinAmount": 3400000,
+    "MaxAmount": null,
+    "Period": "Annual",
+    "Assumption": null
+  },
+  "Qualification": "Diploma in Computer Science",
+  "Occupation": "NA",
+  "JobDetails": "NA",
+  "Address": "NA",
+  "ContactDetails": "MetemalGothram : Murkula",
+  "ContactNumbers": [
+    "NA"
+  ],
+  "OtherDetails": {
+    "Height": "6.2\u2019",
+    "Complexion": "Fair",
+    "Father\u0027s Occupation": "T.C.S, Banglore",
+    "Caste": "Arya Vysya"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-13 at 9.01.29 PM.jpeg"
+}

@@ -1,0 +1,105 @@
+{
+  "ProfileId": "1b7ff28f-955c-4a19-9aa8-19dc7c9a271f",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-13 at 9.03.23 PM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-13 at 9.03.23 PM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "62702627E0A1F1384DF1A4D328CE79C814F347F2ABDDC6E04B61AE01300C4323",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:14.9113412+05:30",
+  "Match": {
+    "Category": "NonMatching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Unknown",
+        "Detail": "Date of birth not found in the profile."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Pass",
+        "Detail": "Vishakha is in the bride\u0027s matching stars."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u0027Moorkhala\u0027 differs from the bride\u0027s (Chaturbila)."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Fail",
+        "Detail": "16,00,000 per annum is below the minimum of 20,00,000."
+      }
+    ],
+    "Location": {
+      "Text": "Flat no 208, INDRAPRASTHA RESIDENCY, Bachupally, Hyderabad.",
+      "District": "Hyderabad",
+      "DistanceKm": 480,
+      "Priority": "Far"
+    },
+    "NeedsReview": false,
+    "Remarks": [
+      "16,00,000 per annum is below the minimum of 20,00,000.",
+      "Gender not found in the profile; treated as Male. Check the original if unsure."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:14.911452+05:30"
+  },
+  "Category": "NonMatching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:14.9120806+05:30",
+      "Action": "Processed and placed in Non-Matching"
+    }
+  ],
+  "FullName": "SURYA MANOJ VUDDAGIRI",
+  "Gender": "NA",
+  "FathersName": "NA",
+  "MothersName": "NA",
+  "DateOfBirth": "NA",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "Narsapur",
+  "Star": "Visakha 3rd Ste",
+  "Raasi": "NA",
+  "Gothram": "Moorkhala",
+  "MaternalGothram": "Viprasitla",
+  "Salary": "16 Lakhs",
+  "SalaryDetails": {
+    "Raw": "16 Lakhs",
+    "Currency": "INR",
+    "MinAmount": 1600000,
+    "MaxAmount": null,
+    "Period": "Annual",
+    "Assumption": null
+  },
+  "Qualification": "M.E (Master of Engineering) J",
+  "Occupation": "Software Engineer FE /; (Gray Matter Software Private Limited; (Bengaluru) /",
+  "JobDetails": "NA",
+  "Address": "Flat no 208, INDRAPRASTHA RESIDENCY, Bachupally, Hyderabad.",
+  "ContactDetails": "8500256252; 9849623930; 8886871566",
+  "ContactNumbers": [
+    "8500256252",
+    "9849623930",
+    "8886871566"
+  ],
+  "OtherDetails": {
+    "Height": "55",
+    "Complexion": "Fair",
+    "Email": "19 : Suryamanoj52@gmail.com \u002B",
+    "Birth": "20-05-1989 at 06:06",
+    "Sister": "One (Elder) Married",
+    "Father": "MURALI KRISHNA MURTHY",
+    "Mother": "BHAGYA LAKSHMI",
+    "Salary (2)": "16 X"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-13 at 9.03.23 PM.jpeg"
+}

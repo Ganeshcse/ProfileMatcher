@@ -1,0 +1,95 @@
+{
+  "ProfileId": "ed533a89-bc2d-4051-99da-19b05f91a3cc",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg",
+  "ExtractionMethod": "Not read (needs a manual look)",
+  "SourceFileHash": "8FB552CC7C55ED83EE8763C0A11131939A800F13EC40E90BD0A3CBBB838E59F7",
+  "DuplicateOf": null,
+  "ReviewKind": "No details found",
+  "ReviewReason": "No profile details could be recognised in the file (no field labels found).",
+  "ProcessedOn": "2026-12-22T00:21:33.5751011+05:30",
+  "Match": {
+    "Category": "Matching",
+    "Criteria": [],
+    "Location": {
+      "Text": "NA",
+      "District": "NA",
+      "DistanceKm": null,
+      "Priority": "Unknown"
+    },
+    "NeedsReview": true,
+    "Remarks": [
+      "No details found: No profile details could be recognised in the file (no field labels found)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:21:33.5751023+05:30"
+  },
+  "Category": "Incompatible",
+  "ManuallyClassified": true,
+  "Notes": "Incompatiable : Age",
+  "History": [
+    {
+      "On": "2026-12-22T00:21:33.5752237+05:30",
+      "Action": "Processed and placed in Needs Review"
+    },
+    {
+      "On": "2026-12-22T00:30:02.1523868+05:30",
+      "Action": "Moved from Needs Review to Incompatible"
+    },
+    {
+      "On": "2026-12-24T13:28:11.584109+05:30",
+      "Action": "Moved from Incompatible to Matching"
+    },
+    {
+      "On": "2026-12-24T13:28:14.6663152+05:30",
+      "Action": "Moved from Matching to Incompatible"
+    },
+    {
+      "On": "2026-12-24T13:28:21.5124734+05:30",
+      "Action": "Moved from Incompatible to Matching"
+    },
+    {
+      "On": "2026-12-24T13:28:27.3082179+05:30",
+      "Action": "Moved from Matching to Incompatible"
+    },
+    {
+      "On": "2026-12-24T13:30:13.9055548+05:30",
+      "Action": "Moved from Incompatible to Matching"
+    },
+    {
+      "On": "2026-12-24T13:30:19.2111233+05:30",
+      "Action": "Moved from Matching to Incompatible"
+    }
+  ],
+  "FullName": "NA",
+  "Gender": "NA",
+  "FathersName": "NA",
+  "MothersName": "NA",
+  "DateOfBirth": "NA",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "NA",
+  "Star": "NA",
+  "Raasi": "NA",
+  "Gothram": "NA",
+  "MaternalGothram": "NA",
+  "Salary": "NA",
+  "SalaryDetails": {
+    "Raw": "NA",
+    "Currency": "NA",
+    "MinAmount": null,
+    "MaxAmount": null,
+    "Period": "NA",
+    "Assumption": null
+  },
+  "Qualification": "NA",
+  "Occupation": "NA",
+  "JobDetails": "NA",
+  "Address": "NA",
+  "ContactDetails": "NA",
+  "ContactNumbers": [
+    "NA"
+  ],
+  "OtherDetails": {},
+  "SourceFile": "WhatsApp Image 2026-12-13 at 8.08.01 AM.jpeg"
+}

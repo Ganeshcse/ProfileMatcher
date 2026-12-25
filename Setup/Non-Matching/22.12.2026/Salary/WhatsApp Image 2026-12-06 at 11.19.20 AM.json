@@ -1,0 +1,103 @@
+{
+  "ProfileId": "6ebe8918-0a22-48da-904f-c7d3a85d705e",
+  "Expectations": "a life partner with good values; eC understanding and",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-06 at 11.19.20 AM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-06 at 11.19.20 AM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "D668AF2CFACCA28A883EBB26AE12F3CB032E56D4C46AF179ED38A2AB23194DE3",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:12.6209832+05:30",
+  "Match": {
+    "Category": "NonMatching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Unknown",
+        "Detail": "Date of birth \u00271991 -_\u0027 is not a valid date (possible OCR error)."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Fail",
+        "Detail": "Jyeshtha is not in the bride\u0027s matching stars."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u0027Granthishila\u0027 differs from the bride\u0027s (Chaturbila)."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Fail",
+        "Detail": "8,00,000 per annum is below the minimum of 20,00,000."
+      }
+    ],
+    "Location": {
+      "Text": "3-3-98, Hanuman Basthi, Bhadradri Kothagudem, 507101",
+      "District": "Khammam",
+      "DistanceKm": 306,
+      "Priority": "Near"
+    },
+    "NeedsReview": false,
+    "Remarks": [
+      "8,00,000 per annum is below the minimum of 20,00,000.",
+      "Gender not found in the profile; treated as Male. Check the original if unsure.",
+      "Near the bride\u0027s location (Khammam, about 306 km)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:12.6218156+05:30"
+  },
+  "Category": "NonMatching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:12.6229629+05:30",
+      "Action": "Processed and placed in Non-Matching"
+    }
+  ],
+  "FullName": "NA",
+  "Gender": "NA",
+  "FathersName": "KUMARASWAMY",
+  "MothersName": "SHANTHA KUMARI",
+  "DateOfBirth": "1991 -_",
+  "TimeOfBirth": "1:15PM",
+  "PlaceOfBirth": "Rajahmundry",
+  "Star": "Jyeshtha )",
+  "Raasi": "Vrischika (Scorpio)",
+  "Gothram": "Granthishila",
+  "MaternalGothram": "i Sitisetla",
+  "Salary": "\u20B9 8 Lakh",
+  "SalaryDetails": {
+    "Raw": "\u20B9 8 Lakh",
+    "Currency": "INR",
+    "MinAmount": 800000,
+    "MaxAmount": null,
+    "Period": "Annual",
+    "Assumption": null
+  },
+  "Qualification": "MBA",
+  "Occupation": "NA",
+  "JobDetails": "Manager; Royal Enfield; Branches - Bhadradri Kothagudem; Manuguru, Bhadrachalam",
+  "Address": "3-3-98, Hanuman Basthi, Bhadradri Kothagudem, 507101",
+  "ContactDetails": "9290111229; 9247320230",
+  "ContactNumbers": [
+    "9290111229",
+    "9247320230"
+  ],
+  "OtherDetails": {
+    "Height": "5 feet 8 inches",
+    "Complexion": "Brown :",
+    "Father\u0027s Occupation": "Real Estate",
+    "Mother\u0027s Occupation": "House Wife /",
+    "MaternalGothram (2)": ") aes)",
+    "Brother Name (Younger)": "Vijay bhargav"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-06 at 11.19.20 AM.jpeg"
+}

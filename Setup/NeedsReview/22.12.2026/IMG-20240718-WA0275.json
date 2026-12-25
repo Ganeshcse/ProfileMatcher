@@ -1,0 +1,67 @@
+{
+  "ProfileId": "1223776a-3b6c-49c3-902e-ffcba6a2298a",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "IMG-20240718-WA0275.jpg",
+  "OriginalFileName": "IMG-20240718-WA0275.jpg",
+  "ExtractionMethod": "Not read (needs a manual look)",
+  "SourceFileHash": "0EACB91AAF76AD7C9266BA8721052D7D5A998B74D4B17F5687F327C376AB9ADA",
+  "DuplicateOf": null,
+  "ReviewKind": "No details found",
+  "ReviewReason": "No profile details could be recognised in the file (no field labels found).",
+  "ProcessedOn": "2026-12-22T00:22:18.586875+05:30",
+  "Match": {
+    "Category": "Matching",
+    "Criteria": [],
+    "Location": {
+      "Text": "NA",
+      "District": "NA",
+      "DistanceKm": null,
+      "Priority": "Unknown"
+    },
+    "NeedsReview": true,
+    "Remarks": [
+      "No details found: No profile details could be recognised in the file (no field labels found)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:22:18.5868751+05:30"
+  },
+  "Category": "NeedsReview",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:22:18.5869908+05:30",
+      "Action": "Processed and placed in Needs Review"
+    }
+  ],
+  "FullName": "NA",
+  "Gender": "NA",
+  "FathersName": "NA",
+  "MothersName": "NA",
+  "DateOfBirth": "NA",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "NA",
+  "Star": "NA",
+  "Raasi": "NA",
+  "Gothram": "NA",
+  "MaternalGothram": "NA",
+  "Salary": "NA",
+  "SalaryDetails": {
+    "Raw": "NA",
+    "Currency": "NA",
+    "MinAmount": null,
+    "MaxAmount": null,
+    "Period": "NA",
+    "Assumption": null
+  },
+  "Qualification": "NA",
+  "Occupation": "NA",
+  "JobDetails": "NA",
+  "Address": "NA",
+  "ContactDetails": "NA",
+  "ContactNumbers": [
+    "NA"
+  ],
+  "OtherDetails": {},
+  "SourceFile": "IMG-20240718-WA0275.jpg"
+}

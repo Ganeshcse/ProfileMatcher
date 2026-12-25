@@ -1,0 +1,105 @@
+{
+  "ProfileId": "0efc6ec5-62bd-4f6e-940d-6cbbc7e4e869",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-19 at 1.57.17 PM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-19 at 1.57.17 PM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "F9E709393FEABA8B8FA84A7643C2AAF14F35AE53B9E70B1C4A7E5523A2067A5E",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:07.637273+05:30",
+  "Match": {
+    "Category": "Matching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Pass",
+        "Detail": "Groom born 25-04-1993, 347 day(s) older than the bride (07-04-1994); at least 1 day(s) are needed."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Pass",
+        "Detail": "Profile is Male."
+      },
+      {
+        "Name": "Star",
+        "Status": "Pass",
+        "Detail": "Rohini is in the bride\u0027s matching stars."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u0027Santhikula\u0027 differs from the bride\u0027s (Chaturbila)."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Pass",
+        "Detail": "20,00,000 per annum meets the minimum of 20,00,000."
+      }
+    ],
+    "Location": {
+      "Text": "Turuvolu village, Cheedikada Mandal, Visakhapatanm Dist, Andhra Pradesh St.",
+      "District": "Visakhapatnam",
+      "DistanceKm": 23,
+      "Priority": "Near"
+    },
+    "NeedsReview": false,
+    "Remarks": [
+      "Near the bride\u0027s location (Visakhapatnam, about 23 km)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:07.637393+05:30"
+  },
+  "Category": "Matching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:07.6409665+05:30",
+      "Action": "Processed and placed in Matching"
+    }
+  ],
+  "FullName": "Venkata Ayyappa Palakurthi",
+  "Gender": "Male",
+  "FathersName": "Parameswara Rao Palakurthi",
+  "MothersName": "Narayanamma Palakurthi",
+  "DateOfBirth": "25-04-1993",
+  "TimeOfBirth": "12:00 PM",
+  "PlaceOfBirth": "Visakhapatnam",
+  "Star": "Rohini",
+  "Raasi": "Vrishabha (Taurus)",
+  "Gothram": "Santhikula",
+  "MaternalGothram": "Chandrakula",
+  "Salary": "20Lpa",
+  "SalaryDetails": {
+    "Raw": "20Lpa",
+    "Currency": "INR",
+    "MinAmount": 2000000,
+    "MaxAmount": null,
+    "Period": "Annual",
+    "Assumption": null
+  },
+  "Qualification": "B.Tech",
+  "Occupation": "Solution Delivery Lead",
+  "JobDetails": "Deloitte",
+  "Address": "Turuvolu village, Cheedikada Mandal, Visakhapatanm Dist, Andhra Pradesh St.",
+  "ContactDetails": "9398930594",
+  "ContactNumbers": [
+    "9398930594"
+  ],
+  "OtherDetails": {
+    "Height": "5Sft7in.",
+    "Complexion": "Fair",
+    "Father\u0027s Occupation": "Business",
+    "Mother\u0027s Occupation": "House wife",
+    "Caste": "Arya Vyasa",
+    "Religion": "Hindu",
+    "Marital Status": "Never Married",
+    "Email": "pvayyappa485@gmail.com",
+    "Manglik": "No",
+    "Sister": "01 (Married)",
+    "Brother in-Law Contact": "9014688356 / 9381347569"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-19 at 1.57.17 PM.jpeg"
+}

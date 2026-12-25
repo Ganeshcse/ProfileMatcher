@@ -1,0 +1,97 @@
+{
+  "ProfileId": "ac6cc350-d42f-4c59-8068-afcbcfa9741e",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-13 at 12.47.21 PM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-13 at 12.47.21 PM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "07F2CC9DF94413063C36A2BFE49A05162B491E3651E822505FC499856D1C1FC0",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:16.5110975+05:30",
+  "Match": {
+    "Category": "PartialMatching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Unknown",
+        "Detail": "Date of birth \u0027\u0026 time 13* June, 1990 11.29 hrs.(AM)\u0027 is not a valid date (possible OCR error)."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Fail",
+        "Detail": "Shravana is not in the bride\u0027s matching stars."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u0027Devisetla\u0027 differs from the bride\u0027s (Chaturbila). Maternal gothram is the same as the bride\u0027s, which is allowed."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Pass",
+        "Detail": "30,00,000 per annum meets the minimum of 20,00,000."
+      }
+    ],
+    "Location": {
+      "Text": "Plot no \u2014 13 , Jawahar Nagar Colony, Road, Paradise, Secunderabad - 500003, Cudappah, Andhra Pradesh, 15 Father D. Sudhakar, (Retd) Accounts Officer, HMT - Hyderabad, 16 Mother D. Seetha Rama Mani, (Retd) BSNL Employee, 17 Sister (Elder) D. Pranitha B.Tech IT, PGDM \u2014 HR \u2014 Amazon, (Married) to Praveen Vagicherla \u2014 SAP TL, Nayara Energy",
+      "District": "Hyderabad",
+      "DistanceKm": 480,
+      "Priority": "Far"
+    },
+    "NeedsReview": true,
+    "Remarks": [
+      "Could not evaluate: Date of birth. Please review the profile manually.",
+      "Gender not found in the profile; treated as Male. Check the original if unsure."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:16.5163342+05:30"
+  },
+  "Category": "PartialMatching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:16.5170465+05:30",
+      "Action": "Processed and placed in Partial-Matching"
+    }
+  ],
+  "FullName": "Devathi Mani Kiran",
+  "Gender": "NA",
+  "FathersName": "NA",
+  "MothersName": "NA",
+  "DateOfBirth": "\u0026 time 13* June, 1990 11.29 hrs.(AM)",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "Hyderabad",
+  "Star": "Sravana 4\u0022 Padam",
+  "Raasi": "Makara",
+  "Gothram": "Devisetla",
+  "MaternalGothram": "Midhunakula",
+  "Salary": "30 LPA",
+  "SalaryDetails": {
+    "Raw": "30 LPA",
+    "Currency": "INR",
+    "MinAmount": 3000000,
+    "MaxAmount": null,
+    "Period": "Annual",
+    "Assumption": null
+  },
+  "Qualification": "B.tech (Aeronautical) from Gurunanak",
+  "Occupation": "Manager at Novartis; (Hyderabad)",
+  "JobDetails": "NA",
+  "Address": "Plot no \u2014 13 , Jawahar Nagar Colony, Road, Paradise, Secunderabad - 500003, Cudappah, Andhra Pradesh, 15 Father D. Sudhakar, (Retd) Accounts Officer, HMT - Hyderabad, 16 Mother D. Seetha Rama Mani, (Retd) BSNL Employee, 17 Sister (Elder) D. Pranitha B.Tech IT, PGDM \u2014 HR \u2014 Amazon, (Married) to Praveen Vagicherla \u2014 SAP TL, Nayara Energy",
+  "ContactDetails": "(Mother) 9493362329, 040 - 2: Ack",
+  "ContactNumbers": [
+    "9493362329"
+  ],
+  "OtherDetails": {
+    "Height": "5\u2019 6\u201D (168 cm)",
+    "Caste": "Arya Vysya"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-13 at 12.47.21 PM.jpeg"
+}

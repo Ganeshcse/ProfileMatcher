@@ -1,0 +1,71 @@
+{
+  "ProfileId": "18f82d48-223d-4fa9-816a-1033893c23f4",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg",
+  "ExtractionMethod": "Not read (needs a manual look)",
+  "SourceFileHash": "245DAFDC3BABEAEE5352AA47B0B25DC6D42AAB4BF1E14DAB9AEDCF126699C0BE",
+  "DuplicateOf": null,
+  "ReviewKind": "No details found",
+  "ReviewReason": "No profile details could be recognised in the file (no field labels found).",
+  "ProcessedOn": "2026-12-22T00:21:28.815209+05:30",
+  "Match": {
+    "Category": "Matching",
+    "Criteria": [],
+    "Location": {
+      "Text": "NA",
+      "District": "NA",
+      "DistanceKm": null,
+      "Priority": "Unknown"
+    },
+    "NeedsReview": true,
+    "Remarks": [
+      "No details found: No profile details could be recognised in the file (no field labels found)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:21:28.81521+05:30"
+  },
+  "Category": "NonMatching",
+  "ManuallyClassified": true,
+  "Notes": "They are not interested after we followed up so many times. So marking it as Non-Matching.",
+  "History": [
+    {
+      "On": "2026-12-22T00:21:28.8161847+05:30",
+      "Action": "Processed and placed in Needs Review"
+    },
+    {
+      "On": "2026-12-22T00:29:51.2638529+05:30",
+      "Action": "Moved from Needs Review to Non-Matching"
+    }
+  ],
+  "FullName": "NA",
+  "Gender": "NA",
+  "FathersName": "NA",
+  "MothersName": "NA",
+  "DateOfBirth": "NA",
+  "TimeOfBirth": "NA",
+  "PlaceOfBirth": "NA",
+  "Star": "NA",
+  "Raasi": "NA",
+  "Gothram": "NA",
+  "MaternalGothram": "NA",
+  "Salary": "NA",
+  "SalaryDetails": {
+    "Raw": "NA",
+    "Currency": "NA",
+    "MinAmount": null,
+    "MaxAmount": null,
+    "Period": "NA",
+    "Assumption": null
+  },
+  "Qualification": "NA",
+  "Occupation": "NA",
+  "JobDetails": "NA",
+  "Address": "NA",
+  "ContactDetails": "NA",
+  "ContactNumbers": [
+    "NA"
+  ],
+  "OtherDetails": {},
+  "SourceFile": "WhatsApp Image 2026-12-13 at 8.07.59 AM.jpeg"
+}

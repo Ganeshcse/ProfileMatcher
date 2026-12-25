@@ -1,0 +1,98 @@
+{
+  "ProfileId": "297079b0-b773-4658-a0a0-f709ce9a02ab",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-17 at 10.36.19 AM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-17 at 10.36.19 AM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "A862CE64A2954576021ED50E6B2E40B7A42C5EED4A894D6233240F8E51A9C88E",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:18.5875143+05:30",
+  "Match": {
+    "Category": "PartialMatching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Pass",
+        "Detail": "Groom born 14-05-1993, 328 day(s) older than the bride (07-04-1994); at least 1 day(s) are needed."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Unknown",
+        "Detail": "Star not found in the profile."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u0027Venukala\u0027 differs from the bride\u0027s (Chaturbila)."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Unknown",
+        "Detail": "Salary not found in the profile."
+      }
+    ],
+    "Location": {
+      "Text": "MADUGULA, ANAKPALLE DIST, Others, :- GOOD LOOKING GIRL FROM DECENT, FAMILY",
+      "District": "Anakapalli",
+      "DistanceKm": 0,
+      "Priority": "Near"
+    },
+    "NeedsReview": true,
+    "Remarks": [
+      "Could not evaluate: Star, Salary. Please review the profile manually.",
+      "Gender not found in the profile; treated as Male. Check the original if unsure.",
+      "Near the bride\u0027s location (Anakapalli, about 0 km)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:18.5876032+05:30"
+  },
+  "Category": "PartialMatching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:18.5880955+05:30",
+      "Action": "Processed and placed in Partial-Matching"
+    }
+  ],
+  "FullName": "NA",
+  "Gender": "NA",
+  "FathersName": "NA",
+  "MothersName": "NA",
+  "DateOfBirth": "14-05-1993",
+  "TimeOfBirth": "8:15PM",
+  "PlaceOfBirth": "MADUGULA : )",
+  "Star": "NA",
+  "Raasi": "NA",
+  "Gothram": "Venukala",
+  "MaternalGothram": "Grandhisila",
+  "Salary": "NA",
+  "SalaryDetails": {
+    "Raw": "NA",
+    "Currency": "NA",
+    "MinAmount": null,
+    "MaxAmount": null,
+    "Period": "NA",
+    "Assumption": null
+  },
+  "Qualification": "M.TECH ( NIT CALICUT)",
+  "Occupation": "ELECTRICAL ENGINEER; FINANCE BUSINESS",
+  "JobDetails": "BHEL( GOVT. OF INDIA)",
+  "Address": "MADUGULA, ANAKPALLE DIST, Others, :- GOOD LOOKING GIRL FROM DECENT, FAMILY",
+  "ContactDetails": "6301551953; Mother - KURALLA SEETHA; Brother - ARUN KUMAR ( ELDER, MARRIED); Sister - NIL",
+  "ContactNumbers": [
+    "6301551953"
+  ],
+  "OtherDetails": {
+    "Height": "510\u0022",
+    "CURRENT JOB": "Tuticorin( Port City, Tamilnadu)"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-17 at 10.36.19 AM.jpeg"
+}

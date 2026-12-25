@@ -1,0 +1,101 @@
+{
+  "ProfileId": "4ccaf733-2a16-40b2-8f0e-99b7898d960e",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-19 at 1.42.27 PM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-19 at 1.42.27 PM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "E67F5FFE47B8E0D423EB5A70E58DEC3FE6535070331CE926F347E4B0DFD9BFE4",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:19.6325037+05:30",
+  "Match": {
+    "Category": "PartialMatching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Pass",
+        "Detail": "Groom born 20-09-1992, 564 day(s) older than the bride (07-04-1994); at least 1 day(s) are needed."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Fail",
+        "Detail": "Ardra is not in the bride\u0027s matching stars."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u0027Srilakula\u0027 differs from the bride\u0027s (Chaturbila)."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Pass",
+        "Detail": "24,00,000 per annum meets the minimum of 20,00,000."
+      }
+    ],
+    "Location": {
+      "Text": "13-167/23, Opp. S.R.G-1 Convention, Hall, Kothapeta, Chirala, DSS, abd DAaoVS\\",
+      "District": "Bapatla",
+      "DistanceKm": 335,
+      "Priority": "Near"
+    },
+    "NeedsReview": false,
+    "Remarks": [
+      "Gender not found in the profile; treated as Male. Check the original if unsure.",
+      "Near the bride\u0027s location (Bapatla, about 335 km)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:19.6327113+05:30"
+  },
+  "Category": "PartialMatching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:19.6333647+05:30",
+      "Action": "Processed and placed in Partial-Matching"
+    }
+  ],
+  "FullName": "Hanuman Dileep Batchu",
+  "Gender": "NA",
+  "FathersName": "Harinaryana",
+  "MothersName": "Anjanee Kumari",
+  "DateOfBirth": "20-09-1992",
+  "TimeOfBirth": "06:09 PM",
+  "PlaceOfBirth": "Kattubadivari Palem (Near \u20AC",
+  "Star": "Arudra yin 4",
+  "Raasi": "Mithuna (Gemini)",
+  "Gothram": "Srilakula",
+  "MaternalGothram": "Sanakula",
+  "Salary": "24LPA",
+  "SalaryDetails": {
+    "Raw": "24LPA",
+    "Currency": "INR",
+    "MinAmount": 2400000,
+    "MaxAmount": null,
+    "Period": "Annual",
+    "Assumption": null
+  },
+  "Qualification": "M.Tech (Power Electronics and",
+  "Occupation": "Software Developer (Apptad; Technologies - Work From Home)",
+  "JobDetails": "NA",
+  "Address": "13-167/23, Opp. S.R.G-1 Convention, Hall, Kothapeta, Chirala, DSS, abd DAaoVS\\",
+  "ContactDetails": "6302564254",
+  "ContactNumbers": [
+    "6302564254"
+  ],
+  "OtherDetails": {
+    "Height": "\u0C35\u0C30\u0C4B",
+    "Complexion": "Fair",
+    "Father\u0027s Occupation": "Private Employee",
+    "Mother\u0027s Occupation": "Home Maker",
+    "Siblings": "Name (Occupation) : Pavan Kumar (RRB JEE)",
+    "Religion": "/Caste : Hindu/Vysya"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-19 at 1.42.27 PM.jpeg"
+}

@@ -1,0 +1,100 @@
+{
+  "ProfileId": "acc5df51-f6c9-42af-8262-2c3d76581d59",
+  "Expectations": "NA",
+  "References": "NA",
+  "StoredFileName": "WhatsApp Image 2026-12-15 at 3.37.58 PM.jpeg",
+  "OriginalFileName": "WhatsApp Image 2026-12-15 at 3.37.58 PM.jpeg",
+  "ExtractionMethod": "OCR psm=6",
+  "SourceFileHash": "A80461A768EDEAF7661F54A9F2999A97D6D509F11B6EBAF95C97646A8812CE03",
+  "DuplicateOf": null,
+  "ReviewKind": "",
+  "ReviewReason": "",
+  "ProcessedOn": "2026-12-22T00:24:17.3505373+05:30",
+  "Match": {
+    "Category": "NonMatching",
+    "Criteria": [
+      {
+        "Name": "Date of birth",
+        "Status": "Pass",
+        "Detail": "Groom born 19-11-1990, 1,235 day(s) older than the bride (07-04-1994); at least 1 day(s) are needed."
+      },
+      {
+        "Name": "Gender",
+        "Status": "Skipped",
+        "Detail": "Gender not found in the profile; treated as Male. Check the original if unsure."
+      },
+      {
+        "Name": "Star",
+        "Status": "Fail",
+        "Detail": "Jyeshtha is not in the bride\u0027s matching stars."
+      },
+      {
+        "Name": "Gothram",
+        "Status": "Pass",
+        "Detail": "Groom gothram \u0027Midhunakula\u0027 differs from the bride\u0027s (Chaturbila)."
+      },
+      {
+        "Name": "Salary",
+        "Status": "Fail",
+        "Detail": "15,00,000 per annum is below the minimum of 20,00,000."
+      }
+    ],
+    "Location": {
+      "Text": "Pothuru Vari Street, Vizianagaram, Andhra Pradesh - 535002.",
+      "District": "Vizianagaram",
+      "DistanceKm": 64,
+      "Priority": "Near"
+    },
+    "NeedsReview": false,
+    "Remarks": [
+      "15,00,000 per annum is below the minimum of 20,00,000.",
+      "Gender not found in the profile; treated as Male. Check the original if unsure.",
+      "Near the bride\u0027s location (Vizianagaram, about 64 km)."
+    ],
+    "EvaluatedOn": "2026-12-22T00:24:17.35064+05:30"
+  },
+  "Category": "NonMatching",
+  "ManuallyClassified": false,
+  "Notes": "",
+  "History": [
+    {
+      "On": "2026-12-22T00:24:17.3510528+05:30",
+      "Action": "Processed and placed in Non-Matching"
+    }
+  ],
+  "FullName": "Manikonda Sailesh Kumar",
+  "Gender": "NA",
+  "FathersName": "Manikonda Lakshmi Ganapathi Rao (Late)",
+  "MothersName": "Manikonda Swathi (Devi)",
+  "DateOfBirth": "19-11-1990",
+  "TimeOfBirth": "11:45 PM",
+  "PlaceOfBirth": "Vizianagaram, Andhra Pradesh",
+  "Star": "Jyestha 4\u0022 Padam",
+  "Raasi": "Vruschika",
+  "Gothram": "Midhunakula",
+  "MaternalGothram": "Padagasilla",
+  "Salary": "15 Lakhs PA",
+  "SalaryDetails": {
+    "Raw": "15 Lakhs PA",
+    "Currency": "INR",
+    "MinAmount": 1500000,
+    "MaxAmount": null,
+    "Period": "Annual",
+    "Assumption": null
+  },
+  "Qualification": "ICWAI; MBA",
+  "Occupation": "Senior Analyst at Accenture, Hyderabad 7",
+  "JobDetails": "NA",
+  "Address": "Pothuru Vari Street, Vizianagaram, Andhra Pradesh - 535002.",
+  "ContactDetails": "8099009243; 8125562798 (Whatsapp)",
+  "ContactNumbers": [
+    "8099009243",
+    "8125562798"
+  ],
+  "OtherDetails": {
+    "Height": "5.8\u201D",
+    "Sister (Elder)": "Vangala Krishna Priya (Housewife)",
+    "MaternalGothram (2)": "uncle: Vusirikala Srinivasa Rao \u2014 8328426126"
+  },
+  "SourceFile": "WhatsApp Image 2026-12-15 at 3.37.58 PM.jpeg"
+}
